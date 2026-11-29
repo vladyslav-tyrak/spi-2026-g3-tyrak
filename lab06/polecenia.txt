@@ -1,25 +1,25 @@
-apropos - przeszukuje nazwy i opisy stron podr˛ecznika systemowego
-cal - wy´swietla kalendarz
-cat- wyswitla zawartosch pliku 
+apropos - przeszukuje nazwy i opisy stron podrecznika systemowego
+cal - wyswietla kalendarz
+cat - wyswietla zawartosc pliku
 cd - zmienia katalog
-chmod -zmienia prawa dostepu
+chmod - zmienia prawa dostepu
 cp - kopiuje pliki
-date - wyswietla date i gozine
+date - wyswietla date i godzine
 df - pokazuje wolne miejsce na dysku
-echo - wypisuje tekst 
+echo - wypisuje tekst
 free - pokazuje wolna pamiec
-grep - wyzxukuje wzorzec w pliku 
-head - wyswietla pozcatek w pliku 
-id - wyswietla identyfikator uzytkowika
-ls - wyswiet;a zawartosch katalogu 
-man - wyswietla podrecznik poleczenia
-mkdir - tworzy katalog 
-mv - prenosi lub zmienie nazwe pliku
+grep - wyszukuje wzorzec w pliku
+head - wyswietla poczatek pliku
+id - wyswietla identyfikator uzytkownika
+ls - wyswietla zawartosc katalogu
+man - wyswietla podrecznik polecenia
+mkdir - tworzy katalog
+mv - przenosi lub zmienia nazwe pliku
 pwd - wyswietla biezacy katalog
 rm - usuwa pliki
-sort - sotruje wiersze 
+sort - sortuje wiersze
 tail - wyswietla koniec pliku
 touch - tworzy pusty plik
-uname - informacjy o systemie
-wc - liczy wiersze , slowa i bajty
-whoami - wyswietla nazwe uzytkonika
+uname - informacje o systemie
+wc - liczy wiersze, slowa i bajty
+whoami - wyswietla nazwe uzytkownika
