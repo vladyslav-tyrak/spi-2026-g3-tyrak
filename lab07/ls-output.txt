@@ -1,0 +1,1787 @@
+total 347680
+-rwxr-xr-x 1 root root       51648 sty  8  2024 [
+-rwxr-xr-x 1 root root       35344 mar  6  2024 aa-enabled
+-rwxr-xr-x 1 root root       35344 mar  6  2024 aa-exec
+-rwxr-xr-x 1 root root       31248 mar  6  2024 aa-features-abi
+-rwxr-xr-x 1 root root       22912 sty 12  2022 aconnect
+-rwxr-xr-x 1 root root        1622 mar 11  2026 acpidbg
+-rwxr-xr-x 1 root root       19016 sty 25  2022 acpi_listen
+-rwxr-xr-x 1 root root       14478 paź 24  2023 add-apt-repository
+-rwxr-xr-x 1 root root       14720 mar  6  2026 addpart
+lrwxrwxrwx 1 root root          26 gru  3  2025 addr2line -> x86_64-linux-gnu-addr2line
+-rwxr-xr-x 1 root root       39456 sty 27  2026 afm2pl
+-rwxr-xr-x 1 root root       53824 sty 27  2026 afm2tfm
+-rwxr-xr-x 1 root root      150376 mar 25  2022 airscan-discover
+-rwxr-xr-x 1 root root      536384 sty 27  2026 aleph
+-rwxr-xr-x 1 root root       43456 sty 12  2022 alsabat
+-rwxr-xr-x 1 root root       85328 sty 12  2022 alsaloop
+-rwxr-xr-x 1 root root       86312 sty 12  2022 alsamixer
+-rwxr-xr-x 1 root root       76160 sty 12  2022 alsatplg
+-rwxr-xr-x 1 root root       31576 sty 12  2022 alsaucm
+-rwxr-xr-x 1 root root       31112 sty 12  2022 amidi
+-rwxr-xr-x 1 root root       63952 sty 12  2022 amixer
+-rwxr-xr-x 1 root root         274 mar 23  2022 apg
+-rwxr-xr-x 1 root root       26784 mar 23  2022 apgbfm
+-rwxr-xr-x 1 root root       84400 sty 12  2022 aplay
+-rwxr-xr-x 1 root root       27016 sty 12  2022 aplaymidi
+-rwxr-xr-x 1 root root        2568 lip 10  2024 apport-bug
+-rwxr-xr-x 1 root root       13360 lip 29  2025 apport-cli
+lrwxrwxrwx 1 root root          10 lip 29  2025 apport-collect -> apport-bug
+-rwxr-xr-x 1 root root        2070 lip 29  2025 apport-unpack
+-rwxr-xr-x 1 root root       14648 mar 25  2022 appres
+-rwxr-xr-x 1 root root      121064 lut 24  2022 appstreamcli
+lrwxrwxrwx 1 root root           6 paź  8  2024 apropos -> whatis
+-rwxr-xr-x 1 root root       18824 paź  6  2023 apt
+lrwxrwxrwx 1 root root          18 paź  8  2024 apt-add-repository -> add-apt-repository
+-rwxr-xr-x 1 root root       84448 paź  6  2023 apt-cache
+-rwxr-xr-x 1 root root       27104 paź  6  2023 apt-cdrom
+-rwxr-xr-x 1 root root       27024 paź  6  2023 apt-config
+-rwxr-xr-x 1 root root        1039 mar 17  2022 aptdcon
+-rwxr-xr-x 1 root root       23008 paź  6  2023 apt-extracttemplates
+-rwxr-xr-x 1 root root      236008 paź  6  2023 apt-ftparchive
+-rwxr-xr-x 1 root root       51680 paź  6  2023 apt-get
+-rwxr-xr-x 1 root root       28173 paź  6  2023 apt-key
+-rwxr-xr-x 1 root root       51680 paź  6  2023 apt-mark
+-rwxr-xr-x 1 root root       39320 paź  6  2023 apt-sortpkgs
+-rwxr-xr-x 1 root root         273 maj 19  2016 apturl
+-rwxr-xr-x 1 root root        1544 mar 23  2022 apturl-gtk
+lrwxrwxrwx 1 root root          19 gru  3  2025 ar -> x86_64-linux-gnu-ar
+-rwxr-xr-x 1 root root       31240 sty  8  2024 arch
+lrwxrwxrwx 1 root root           5 paź  8  2024 arecord -> aplay
+-rwxr-xr-x 1 root root       31120 sty 12  2022 arecordmidi
+-rwxr-xr-x 1 root root       14656 mar 20  2023 arm2hpdl
+lrwxrwxrwx 1 root root          19 gru  3  2025 as -> x86_64-linux-gnu-as
+-rwxr-xr-x 1 root root       27008 sty 12  2022 aseqdump
+-rwxr-xr-x 1 root root       22968 sty 12  2022 aseqnet
+-rwxr-xr-x 1 root root      145904 mar 23  2022 aspell
+-rwxr-xr-x 1 root root        2044 mar 23  2022 aspell-import
+-rwxr-xr-x 1 root root       14640 mar 25  2022 atobm
+-rwxr-xr-x 1 root root       47432 sty 27  2026 autosp
+-rwxr-xr-x 1 root root       31120 sty 15  2026 avahi-browse
+lrwxrwxrwx 1 root root          12 sty 15  2026 avahi-browse-domains -> avahi-browse
+-rwxr-xr-x 1 root root       27016 sty 15  2026 avahi-publish
+lrwxrwxrwx 1 root root          13 sty 15  2026 avahi-publish-address -> avahi-publish
+lrwxrwxrwx 1 root root          13 sty 15  2026 avahi-publish-service -> avahi-publish
+-rwxr-xr-x 1 root root       22920 sty 15  2026 avahi-resolve
+lrwxrwxrwx 1 root root          13 sty 15  2026 avahi-resolve-address -> avahi-resolve
+lrwxrwxrwx 1 root root          13 sty 15  2026 avahi-resolve-host-name -> avahi-resolve
+-rwxr-xr-x 1 root root       14728 sty 15  2026 avahi-set-host-name
+-rwxr-xr-x 1 root root       22792 sty 21  2025 avinfo
+lrwxrwxrwx 1 root root          21 paź  8  2024 awk -> /etc/alternatives/awk
+-rwxr-xr-x 1 root root       92544 sty 12  2022 axfer
+-rwxr-xr-x 1 root root       80272 sty 27  2026 axohelp
+-rwxr-xr-x 1 root root       51728 sty  8  2024 b2sum
+-rwxr-xr-x 1 root root      244304 lut 14  2022 baobab
+-rwxr-xr-x 1 root root       35336 sty  8  2024 base32
+-rwxr-xr-x 1 root root       35336 sty  8  2024 base64
+-rwxr-xr-x 1 root root       35336 sty  8  2024 basename
+-rwxr-xr-x 1 root root       47624 sty  8  2024 basenc
+-rwxr-xr-x 1 root root     1396520 mar 14  2024 bash
+-rwxr-xr-x 1 root root        6818 mar 14  2024 bashbug
+-rwxr-xr-x 1 root root       93000 mar 23  2022 bc
+-rwxr-xr-x 1 root root       43272 mar 25  2022 bdftopcf
+-rwxr-xr-x 1 root root       14488 mar 25  2022 bdftruncate
+lrwxrwxrwx 1 root root          24 paź 31  2024 bibtex -> /etc/alternatives/bibtex
+-rwxr-xr-x 1 root root      142280 sty 27  2026 bibtex8
+-rwxr-xr-x 1 root root      117128 sty 27  2026 bibtex.original
+-rwxr-xr-x 1 root root      150440 sty 27  2026 bibtexu
+-rwxr-xr-x 1 root root      108864 mar 25  2022 bitmap
+-rwxr-xr-x 1 root root       39144 sty 21  2025 bluemoon
+-rwxr-xr-x 1 root root      281392 sty 21  2025 bluetoothctl
+-rwxr-xr-x 1 root root       35224 kwi  8  2022 bluetooth-sendto
+-rwxr-xr-x 1 root root       14664 mar 25  2022 bmtoa
+-rwxr-xr-x 1 root root      125936 lut  7  2022 boltctl
+-rwxr-xr-x 1 root root       72184 mar 13  2026 bootctl
+-rwxr-xr-x 1 root root     1036328 cze 28  2022 brltty
+-rwxr-xr-x 1 root root      293608 cze 28  2022 brltty-ctb
+-rwxr-xr-x 1 root root      244344 cze 28  2022 brltty-trtxt
+-rwxr-xr-x 1 root root      277312 cze 28  2022 brltty-ttb
+-rwxr-xr-x 1 root root      121144 lip 15  2024 broadwayd
+lrwxrwxrwx 1 root root           8 paź  8  2024 browse -> xdg-open
+-rwxr-xr-x 1 root root       30952 sty 21  2025 btattach
+-rwxr-xr-x 1 root root      168960 sty 21  2025 btmgmt
+-rwxr-xr-x 1 root root      870712 sty 21  2025 btmon
+-rwxr-xr-x 1 root root       39296 mar 23  2022 bunzip2
+-rwxr-xr-x 1 root root       92664 mar 13  2026 busctl
+-rwxr-xr-x 1 root root     2193272 sie 13  2024 busybox
+-rwxr-xr-x 1 root root       72160 wrz 23  2024 bwrap
+-rwxr-xr-x 1 root root       39296 mar 23  2022 bzcat
+lrwxrwxrwx 1 root root           6 paź  8  2024 bzcmp -> bzdiff
+-rwxr-xr-x 1 root root        2225 mar 23  2022 bzdiff
+lrwxrwxrwx 1 root root           6 paź  8  2024 bzegrep -> bzgrep
+-rwxr-xr-x 1 root root        4893 lis 27  2021 bzexe
+lrwxrwxrwx 1 root root           6 paź  8  2024 bzfgrep -> bzgrep
+-rwxr-xr-x 1 root root        3775 mar 23  2022 bzgrep
+-rwxr-xr-x 1 root root       39296 mar 23  2022 bzip2
+-rwxr-xr-x 1 root root       14640 mar 23  2022 bzip2recover
+lrwxrwxrwx 1 root root           6 paź  8  2024 bzless -> bzmore
+-rwxr-xr-x 1 root root        1297 mar 23  2022 bzmore
+lrwxrwxrwx 1 root root          21 paź 22  2024 c++ -> /etc/alternatives/c++
+lrwxrwxrwx 1 root root          21 paź 22  2024 c89 -> /etc/alternatives/c89
+-rwxr-xr-x 1 root root         428 lis 17  2020 c89-gcc
+lrwxrwxrwx 1 root root          21 paź 22  2024 c99 -> /etc/alternatives/c99
+-rwxr-xr-x 1 root root         454 lis 17  2020 c99-gcc
+-rwxr-xr-x 1 root root       27016 mar 24  2022 calibrate_ppa
+-rwxr-xr-x 1 root root       18656 sty 11  2023 canberra-gtk-play
+-rwxr-xr-x 1 root root       14648 gru  3  2025 cancel
+lrwxrwxrwx 1 root root           3 paź  8  2024 captoinfo -> tic
+-rwxr-xr-x 1 root root       35288 sty  8  2024 cat
+-rwxr-xr-x 1 root root       35592 mar 17  2022 catman
+-rwxr-xr-x 1 root root         853 gru 11  2021 cautious-launcher
+lrwxrwxrwx 1 root root          20 paź 22  2024 cc -> /etc/alternatives/cc
+-rwxr-xr-x 1 root root       26920 lut 22  2022 cd-create-profile
+-rwxr-xr-x 1 root root       26920 lut 22  2022 cd-fix-profile
+-rwxr-xr-x 1 root root       14632 lut 22  2022 cd-iccdump
+-rwxr-xr-x 1 root root       22824 lut 22  2022 cd-it8
+lrwxrwxrwx 1 root root          24 gru  3  2025 c++filt -> x86_64-linux-gnu-c++filt
+-rwxr-xr-x 1 root root       22832 sie 29  2021 chacl
+-rwxr-sr-x 1 root shadow     72184 lut  6  2024 chage
+lrwxrwxrwx 1 root root          10 paź  8  2024 chardet -> chardetect
+-rwxr-xr-x 1 root root         965 gru 30  2020 chardetect
+-rwxr-xr-x 1 root root       14656 cze  2  2022 chattr
+-rwxr-xr-x 1 root root       59912 sty  8  2024 chcon
+-rwxr-xr-x 1 root root        2771 gru 28  2022 check-language-support
+-rwxr-xr-x 1 root root      272784 mar 23  2022 cheese
+-rwsr-xr-x 1 root root       72712 lut  6  2024 chfn
+-rwxr-xr-x 1 root root       55816 sty  8  2024 chgrp
+-rwxr-xr-x 1 root root       31112 sty 27  2026 chkdvifont
+-rwxr-xr-x 1 root root       55816 sty  8  2024 chmod
+-rwxr-xr-x 1 root root       22912 mar  6  2026 choom
+-rwxr-xr-x 1 root root       59912 sty  8  2024 chown
+-rwxr-xr-x 1 root root       27008 mar  6  2026 chrt
+-rwsr-xr-x 1 root root       44808 lut  6  2024 chsh
+-rwxr-xr-x 1 root root       14568 gru 16  2022 chvt
+-rwxr-xr-x 1 root root       22984 cze  6  2023 cifsiostat
+-rwxr-xr-x 1 root root       35160 sty 21  2025 ciptool
+-rwxr-xr-x 1 root root      149817 lis 22  2021 ckbcomp
+-rwxr-xr-x 1 root root       35240 sty  8  2024 cksum
+-rwxr-xr-x 1 root root       14656 maj 16  2023 clear
+-rwxr-xr-x 1 root root       14568 mar 14  2024 clear_console
+lrwxrwxrwx 1 root root          37 lut 10  2022 clusterdb -> ../share/postgresql-common/pg_wrapper
+-rwxr-xr-x 1 root root       43408 mar 23  2022 cmp
+-rwxr-xr-x 1 root root       14488 gru 16  2022 codepage
+-rwxr-xr-x 1 root root       22920 mar  6  2026 col
+-rwxr-xr-x 1 root root       14728 mar  6  2026 colcrt
+-rwxr-xr-x 1 root root       59688 lut 22  2022 colormgr
+-rwxr-xr-x 1 root root       14728 mar  6  2026 colrm
+-rwxr-xr-x 1 root root       35208 mar  6  2026 column
+-rwxr-xr-x 1 root root       35344 sty  8  2024 comm
+lrwxrwxrwx 1 root root          11 paź  8  2024 compose -> run-mailcap
+-rwxr-xr-x 1 root root       15375 lip 25  2025 corelist
+-rwxr-xr-x 1 root root      141832 sty  8  2024 cp
+-rwxr-xr-x 1 root root        8360 lip 25  2025 cpan
+-rwxr-xr-x 1 root root        8381 lip 25  2025 cpan5.34-x86_64-linux-gnu
+-rwxr-xr-x 1 root root      145040 kwi 28  2024 cpio
+lrwxrwxrwx 1 root root           6 paź  8  2024 cpp -> cpp-11
+lrwxrwxrwx 1 root root          23 gru 18  2025 cpp-11 -> x86_64-linux-gnu-cpp-11
+lrwxrwxrwx 1 root root          23 gru 19  2025 cpp-12 -> x86_64-linux-gnu-cpp-12
+-rwxr-xr-x 1 root root        1622 mar 11  2026 cpupower
+lrwxrwxrwx 1 root root          37 lut 10  2022 createdb -> ../share/postgresql-common/pg_wrapper
+lrwxrwxrwx 1 root root          37 lut 10  2022 createlang -> ../share/postgresql-common/pg_wrapper
+lrwxrwxrwx 1 root root          37 lut 10  2022 createuser -> ../share/postgresql-common/pg_wrapper
+-rwxr-xr-x 1 root root        6963 kwi  7  2026 c_rehash
+-rwxr-sr-x 1 root crontab    39568 mar 23  2022 crontab
+-rwxr-xr-x 1 root root      109064 sty  8  2024 csplit
+-rwxr-xr-x 1 root root       52136 sty 27  2026 ctangle
+-rwxr-xr-x 1 root root       18840 sty 27  2026 ctie
+lrwxrwxrwx 1 root root           6 paź  8  2024 ctstat -> lnstat
+-rwxr-xr-x 1 root root      101376 sty 27  2026 ctwill
+-rwxr-xr-x 1 root root       14648 sty 27  2026 ctwill-refsort
+-rwxr-xr-x 1 root root       14648 sty 27  2026 ctwill-twinx
+-rwxr-xr-x 1 root root       63872 gru  3  2025 cupstestppd
+-rwxr-xr-x 1 root root       39432 sty  8  2024 cut
+-rwxr-xr-x 1 root root       14480 lut 18  2022 cvt
+-rwxr-xr-x 1 root root      303512 mar  2  2026 cvtsudoers
+-rwxr-xr-x 1 root root       97280 sty 27  2026 cweave
+-rwxr-xr-x 1 root root      125688 mar 23  2022 dash
+-rwxr-xr-x 1 root root      104968 sty  8  2024 date
+-rwxr-xr-x 1 root root       14632 paź 25  2022 dbus-cleanup-sockets
+-rwxr-xr-x 1 root root      232776 paź 25  2022 dbus-daemon
+-rwxr-xr-x 1 root root       26920 paź 25  2022 dbus-monitor
+-rwxr-xr-x 1 root root       14632 paź 25  2022 dbus-run-session
+-rwxr-xr-x 1 root root       26920 paź 25  2022 dbus-send
+-rwxr-xr-x 1 root root       14632 paź 25  2022 dbus-update-activation-environment
+-rwxr-xr-x 1 root root       14632 paź 25  2022 dbus-uuidgen
+-rwxr-xr-x 1 root root       26928 maj 17  2023 dbxtool
+-rwxr-xr-x 1 root root       47352 mar 23  2022 dc
+-rwxr-xr-x 1 root root       59608 lut  2  2022 dconf
+-rwxr-xr-x 1 root root       68120 sty  8  2024 dd
+-rwxr-xr-x 1 root root       18752 mar 20  2023 ddstdecode
+-rwxr-xr-x 1 root root       14568 gru 16  2022 deallocvt
+-rwxr-xr-x 1 root root        2859 lut 20  2022 debconf
+-rwxr-xr-x 1 root root       11541 lut 20  2022 debconf-apt-progress
+-rwxr-xr-x 1 root root         608 lut 20  2022 debconf-communicate
+-rwxr-xr-x 1 root root        1719 lut 20  2022 debconf-copydb
+-rwxr-xr-x 1 root root         647 lut 20  2022 debconf-escape
+-rwxr-xr-x 1 root root        2995 lut 20  2022 debconf-set-selections
+-rwxr-xr-x 1 root root        1827 lut 20  2022 debconf-show
+-rwxr-xr-x 1 root root       23504 lis 28  2023 debian-distro-info
+-rwxr-xr-x 1 root root       21394 gru  7  2021 deb-systemd-helper
+-rwxr-xr-x 1 root root        6156 lut 15  2022 deb-systemd-invoke
+-rwxr-xr-x 1 root root      330248 maj 20  2022 deja-dup
+-rwxr-xr-x 1 root root       14720 mar  6  2026 delpart
+-rwxr-xr-x 1 root root       46408 mar 24  2026 delv
+lrwxrwxrwx 1 root root          20 paź  8  2024 desktop-file-edit -> desktop-file-install
+-rwxr-xr-x 1 root root       98752 mar 23  2022 desktop-file-install
+-rwxr-xr-x 1 root root       78528 mar 23  2022 desktop-file-validate
+-rwxr-xr-x 1 root root       59720 sty 27  2026 detex
+-rwxr-xr-x 1 root root      187672 mar 24  2022 devdump
+-rwxr-xr-x 1 root root       44384 sty 27  2026 devnag
+-rwxr-xr-x 1 root root       85072 sty  8  2024 df
+-rwxr-xr-x 1 root root      112944 maj 17  2023 dfu-tool
+-rwxr-xr-x 1 root root        4414 lis 11  2021 dh_bash-completion
+-rwxr-xr-x 1 root root        4298 kwi  1  2022 dh_dkms
+-rwxr-xr-x 1 root root       18392 wrz  4  2021 dh_installtex
+-rwxr-xr-x 1 root root        9444 lut 27  2019 dh_installxmlcatalogs
+-rwxr-xr-x 1 root root        1541 maj 16  2020 dh_perl_openssl
+-rwxr-xr-x 1 root root      133680 mar 23  2022 diff
+-rwxr-xr-x 1 root root       55824 mar 23  2022 diff3
+-rwxr-xr-x 1 root root      154448 mar 24  2026 dig
+-rwxr-xr-x 1 root root      138216 sty  8  2024 dir
+-rwxr-xr-x 1 root root       39440 sty  8  2024 dircolors
+-rwxr-xr-x 1 root root      443408 sty  5  2026 dirmngr
+-rwxr-xr-x 1 root root       56240 sty  5  2026 dirmngr-client
+-rwxr-xr-x 1 root root       31112 sty  8  2024 dirname
+-rwxr-xr-x 1 root root       17143 lis 26  2006 dirsplit
+-rwxr-xr-x 1 root root       22848 sty 27  2026 disdvi
+lrwxrwxrwx 1 root root          18 paź  8  2024 distro-info -> ubuntu-distro-info
+-rwxr-xr-x 1 root root       72304 mar  6  2026 dmesg
+lrwxrwxrwx 1 root root           8 paź  8  2024 dnsdomainname -> hostname
+lrwxrwxrwx 1 root root           8 paź  8  2024 domainname -> hostname
+-rwxr-xr-x 1 root root       10675 lut 13  2024 do-release-upgrade
+-rwxr-xr-x 1 root root      318144 wrz  9  2025 dpkg
+-rwxr-xr-x 1 root root       13832 wrz  9  2025 dpkg-architecture
+-rwxr-xr-x 1 root root        7565 wrz  9  2025 dpkg-buildflags
+-rwxr-xr-x 1 root root       32425 wrz  9  2025 dpkg-buildpackage
+-rwxr-xr-x 1 root root        7624 wrz  9  2025 dpkg-checkbuilddeps
+-rwxr-xr-x 1 root root      137720 wrz  9  2025 dpkg-deb
+-rwxr-xr-x 1 root root        2782 wrz  9  2025 dpkg-distaddfile
+-rwxr-xr-x 1 root root      121336 wrz  9  2025 dpkg-divert
+-rwxr-xr-x 1 root root       17106 wrz  9  2025 dpkg-genbuildinfo
+-rwxr-xr-x 1 root root       17687 wrz  9  2025 dpkg-genchanges
+-rwxr-xr-x 1 root root       14580 wrz  9  2025 dpkg-gencontrol
+-rwxr-xr-x 1 root root       10902 wrz  9  2025 dpkg-gensymbols
+-rwxr-xr-x 1 root root       21209 wrz  9  2025 dpkg-maintscript-helper
+-rwxr-xr-x 1 root root        8903 wrz  9  2025 dpkg-mergechangelogs
+-rwxr-xr-x 1 root root        6789 wrz  9  2025 dpkg-name
+-rwxr-xr-x 1 root root        4947 wrz  9  2025 dpkg-parsechangelog
+-rwxr-xr-x 1 root root      141848 wrz  9  2025 dpkg-query
+-rwxr-xr-x 1 root root        4189 wrz  9  2025 dpkg-realpath
+-rwxr-xr-x 1 root root        8705 wrz  9  2025 dpkg-scanpackages
+-rwxr-xr-x 1 root root        9174 wrz  9  2025 dpkg-scansources
+-rwxr-xr-x 1 root root       31700 wrz  9  2025 dpkg-shlibdeps
+-rwxr-xr-x 1 root root       23106 wrz  9  2025 dpkg-source
+-rwxr-xr-x 1 root root      100872 wrz  9  2025 dpkg-split
+-rwxr-xr-x 1 root root       47368 wrz  9  2025 dpkg-statoverride
+-rwxr-xr-x 1 root root       43424 wrz  9  2025 dpkg-trigger
+-rwxr-xr-x 1 root root        3262 wrz  9  2025 dpkg-vendor
+lrwxrwxrwx 1 root root          29 lis 13  2025 driverless -> ../lib/cups/driver/driverless
+lrwxrwxrwx 1 root root          33 lis 13  2025 driverless-fax -> ../lib/cups/driver/driverless-fax
+lrwxrwxrwx 1 root root          37 lut 10  2022 dropdb -> ../share/postgresql-common/pg_wrapper
+lrwxrwxrwx 1 root root          37 lut 10  2022 droplang -> ../share/postgresql-common/pg_wrapper
+lrwxrwxrwx 1 root root          37 lut 10  2022 dropuser -> ../share/postgresql-common/pg_wrapper
+-rwxr-xr-x 1 root root       41464 sty 27  2026 dt2dv
+-rwxr-xr-x 1 root root      150024 sty  8  2024 du
+-rwxr-xr-x 1 root root      162520 gru 16  2022 dumpkeys
+-rwxr-xr-x 1 root root        5338 mar 17  2022 duplicity
+-rwxr-xr-x 1 root root       24440 sty 27  2026 dv2dt
+-rwxr-xr-x 1 root root       60096 sty 27  2026 dvi2tty
+-rwxr-xr-x 1 root root       31232 sty 27  2026 dvibook
+-rwxr-xr-x 1 root root       23144 sty 27  2026 dviconcat
+-rwxr-xr-x 1 root root       55704 sty 27  2026 dvicopy
+-rwxr-xr-x 1 root root        4487 sty 27  2026 dvihp
+-rwxr-xr-x 1 root root       56136 sty 27  2026 dvilj
+-rwxr-xr-x 1 root root       56136 sty 27  2026 dvilj2p
+-rwxr-xr-x 1 root root       64336 sty 27  2026 dvilj4
+-rwxr-xr-x 1 root root       64336 sty 27  2026 dvilj4l
+lrwxrwxrwx 1 root root           6 sty 27  2026 dvilj6 -> dvilj4
+lrwxrwxrwx 1 root root           6 lut  4  2022 dvilualatex -> luatex
+lrwxrwxrwx 1 root root           6 lut  4  2022 dviluatex -> luatex
+-rwxr-xr-x 1 root root        1007 wrz 25  2025 dvipdf
+lrwxrwxrwx 1 root root           9 sty 27  2026 dvipdfm -> xdvipdfmx
+lrwxrwxrwx 1 root root           9 sty 27  2026 dvipdfmx -> xdvipdfmx
+-rwxr-xr-x 1 root root        2688 sty 27  2026 dvipdft
+-rwxr-xr-x 1 root root       52008 sty 27  2026 dvipos
+-rwxr-xr-x 1 root root      224584 sty 27  2026 dvips
+-rwxr-xr-x 1 root root       23040 sty 27  2026 dviselect
+-rwxr-xr-x 1 root root       48656 sty 27  2026 dvispc
+-rwxr-xr-x 1 root root     3970752 sty 29  2022 dvisvgm
+-rwxr-xr-x 1 root root       35328 sty 27  2026 dvitodvi
+lrwxrwxrwx 1 root root           5 sty 27  2026 dvitomp -> mpost
+-rwxr-xr-x 1 root root       47536 sty 27  2026 dvitype
+lrwxrwxrwx 1 root root          20 gru  3  2025 dwp -> x86_64-linux-gnu-dwp
+lrwxrwxrwx 1 root root           9 sty 27  2026 ebb -> xdvipdfmx
+-rwxr-xr-x 1 root root       35128 sty  8  2024 echo
+-rwxr-xr-x 1 root root       55800 lut 13  2022 ed
+lrwxrwxrwx 1 root root          11 paź  8  2024 edit -> run-mailcap
+lrwxrwxrwx 1 root root          24 paź  8  2024 editor -> /etc/alternatives/editor
+-rwxr-xr-x 1 root root       74432 mar 25  2022 editres
+-rwxr-xr-x 1 root root       22680 sie  3  2021 efibootdump
+-rwxr-xr-x 1 root root       44312 sie  3  2021 efibootmgr
+-rwxr-xr-x 1 root root          28 mar 23  2022 egrep
+-rwxr-xr-x 1 root root       43240 mar  6  2026 eject
+lrwxrwxrwx 1 root root          24 gru  3  2025 elfedit -> x86_64-linux-gnu-elfedit
+-rwxr-xr-x 1 root root       41819 lip 25  2025 enc2xs
+-rwxr-xr-x 1 root root        3078 lip 25  2025 encguess
+-rwxr-xr-x 1 root root       26920 lut  7  2022 enchant-2
+-rwxr-xr-x 1 root root       18728 lut  7  2022 enchant-lsmod-2
+-rwxr-xr-x 1 root root       43976 sty  8  2024 env
+-rwxr-xr-x 1 root root       35200 mar 25  2022 envsubst
+-rwxr-xr-x 1 root root       18808 mar 21  2022 eog
+-rwxr-xr-x 1 root root         639 wrz 25  2025 eps2eps
+-rwxr-xr-x 1 root root      557280 sty 27  2026 eptex
+-rwxr-xr-x 1 root root      192968 mar 23  2022 eqn
+-rwxr-xr-x 1 root root       14496 mar 24  2022 esc-m
+lrwxrwxrwx 1 root root           6 sty 27  2026 etex -> pdftex
+-rwxr-xr-x 1 root root      568176 sty 27  2026 euptex
+-rwxr-xr-x 1 root root       26784 cze 28  2022 eutp
+-rwxr-xr-x 1 root root      532200 paź 19  2023 evince
+-rwxr-xr-x 1 root root       72208 paź 19  2023 evince-previewer
+-rwxr-xr-x 1 root root       18824 paź 19  2023 evince-thumbnailer
+lrwxrwxrwx 1 root root          20 paź  8  2024 ex -> /etc/alternatives/ex
+-rwxr-xr-x 1 root root       35360 sty  8  2024 expand
+-rwxr-sr-x 1 root shadow     23136 lut  6  2024 expiry
+-rwxr-xr-x 1 root root      104872 sty  8  2024 expr
+lrwxrwxrwx 1 root root           9 sty 27  2026 extractbb -> xdvipdfmx
+-rwxr-xr-x 1 root root       72200 sty  8  2024 factor
+-rwxr-xr-x 1 root root       23136 lut  6  2024 faillog
+-rwxr-xr-x 1 root root       31120 mar  5  2022 faked-sysv
+-rwxr-xr-x 1 root root       31112 mar  5  2022 faked-tcp
+lrwxrwxrwx 1 root root          26 paź 22  2024 fakeroot -> /etc/alternatives/fakeroot
+-rwxr-xr-x 1 root root        3995 mar  5  2022 fakeroot-sysv
+-rwxr-xr-x 1 root root        3990 mar  5  2022 fakeroot-tcp
+-rwxr-xr-x 1 root root       22912 mar  6  2026 fallocate
+-rwxr-xr-x 1 root root       26936 sty  8  2024 false
+-rwxr-xr-x 1 root root       22760 mar 23  2022 fc-cache
+-rwxr-xr-x 1 root root       18664 mar 23  2022 fc-cat
+-rwxr-xr-x 1 root root       14568 mar 23  2022 fc-conflist
+-rwxr-xr-x 1 root root       14568 mar 23  2022 fc-list
+-rwxr-xr-x 1 root root       14568 mar 23  2022 fc-match
+-rwxr-xr-x 1 root root       14568 mar 23  2022 fc-pattern
+-rwxr-xr-x 1 root root       14568 mar 23  2022 fc-query
+-rwxr-xr-x 1 root root       14568 mar 23  2022 fc-scan
+-rwxr-xr-x 1 root root       14568 mar 23  2022 fc-validate
+-rwxr-xr-x 1 root root       14568 gru 16  2022 fgconsole
+-rwxr-xr-x 1 root root          28 mar 23  2022 fgrep
+-rwxr-xr-x 1 root root       27200 wrz 11  2023 file
+-rwxr-xr-x 1 root root       26840 lut 10  2022 file2brl
+-rwxr-xr-x 1 root root      541544 mar 21  2022 file-roller
+-rwxr-xr-x 1 root root       22960 mar  6  2026 fincore
+-rwxr-xr-x 1 root root      282088 mar 23  2022 find
+-rwxr-xr-x 1 root root       65136 mar  6  2026 findmnt
+-rwxr-xr-x 1 root root        2377 lut 22  2022 firefox
+-rwxr-xr-x 1 root root       23024 mar  6  2026 flock
+-rwxr-xr-x 1 root root       39432 sty  8  2024 fmt
+lrwxrwxrwx 1 root root          54 lut  4  2022 fmtutil -> ../share/texlive/texmf-dist/scripts/texlive/fmtutil.pl
+lrwxrwxrwx 1 root root          58 lut  4  2022 fmtutil-sys -> ../share/texlive/texmf-dist/scripts/texlive/fmtutil-sys.sh
+lrwxrwxrwx 1 root root          59 lut  4  2022 fmtutil-user -> ../share/texlive/texmf-dist/scripts/texlive/fmtutil-user.sh
+-rwxr-xr-x 1 root root       35336 sty  8  2024 fold
+-rwxr-xr-x 1 root root       39080 mar 25  2022 fonttosfnt
+-rwxr-xr-x 1 root root       31704 mar 20  2023 foo2ddst
+-rwxr-xr-x 1 root root       17268 mar 20  2023 foo2ddst-wrapper
+-rwxr-xr-x 1 root root       31736 mar 20  2023 foo2hbpl2
+-rwxr-xr-x 1 root root       18343 mar 20  2023 foo2hbpl2-wrapper
+-rwxr-xr-x 1 root root       44024 mar 20  2023 foo2hiperc
+-rwxr-xr-x 1 root root       18541 mar 20  2023 foo2hiperc-wrapper
+-rwxr-xr-x 1 root root       39896 mar 20  2023 foo2hp
+-rwxr-xr-x 1 root root       19204 mar 20  2023 foo2hp2600-wrapper
+-rwxr-xr-x 1 root root       43976 mar 20  2023 foo2lava
+-rwxr-xr-x 1 root root       20083 mar 20  2023 foo2lava-wrapper
+-rwxr-xr-x 1 root root       39824 mar 20  2023 foo2oak
+-rwxr-xr-x 1 root root       17871 mar 20  2023 foo2oak-wrapper
+-rwxr-xr-x 1 root root       44064 mar 20  2023 foo2qpdl
+-rwxr-xr-x 1 root root       19514 mar 20  2023 foo2qpdl-wrapper
+-rwxr-xr-x 1 root root       31672 mar 20  2023 foo2slx
+-rwxr-xr-x 1 root root       17603 mar 20  2023 foo2slx-wrapper
+-rwxr-xr-x 1 root root       31744 mar 20  2023 foo2xqx
+-rwxr-xr-x 1 root root       17572 mar 20  2023 foo2xqx-wrapper
+-rwxr-xr-x 1 root root       44064 mar 20  2023 foo2zjs
+lrwxrwxrwx 1 root root           5 paź  8  2024 foo2zjs-icc2ps -> psicc
+-rwxr-xr-x 1 root root        2997 mar 20  2023 foo2zjs-pstops
+-rwxr-xr-x 1 root root       25952 mar 20  2023 foo2zjs-wrapper
+lrwxrwxrwx 1 root root          31 lis 13  2025 foomatic-rip -> ../lib/cups/filter/foomatic-rip
+-rwxr-xr-x 1 root root       88448 lip 15  2022 fprintd-delete
+-rwxr-xr-x 1 root root       93040 lip 15  2022 fprintd-enroll
+-rwxr-xr-x 1 root root       80256 lip 15  2022 fprintd-list
+-rwxr-xr-x 1 root root       88448 lip 15  2022 fprintd-verify
+-rwxr-xr-x 1 root root       26864 paź 31  2023 free
+lrwxrwxrwx 1 root root          21 paź  8  2024 ftp -> /etc/alternatives/ftp
+-rwxr-xr-x 1 root root       22832 lut  1  2024 funzip
+-rwxr-xr-x 1 root root       40256 mar 24  2022 fuser
+lrwxrwxrwx 1 root root          11 paź  8  2024 fusermount -> fusermount3
+-rwsr-xr-x 1 root root       35200 mar 23  2022 fusermount3
+lrwxrwxrwx 1 root root          26 paź  8  2024 futurize -> /etc/alternatives/futurize
+lrwxrwxrwx 1 root root           8 paź  8  2024 fwupdagent -> fwupdmgr
+-rwxr-xr-x 1 root root       84272 maj 17  2023 fwupdate
+-rwxr-xr-x 1 root root      194864 maj 17  2023 fwupdmgr
+-rwxr-xr-x 1 root root      404400 maj 17  2023 fwupdtool
+lrwxrwxrwx 1 root root           6 sie  5  2021 g++ -> g++-11
+lrwxrwxrwx 1 root root          23 gru 18  2025 g++-11 -> x86_64-linux-gnu-g++-11
+-rwxr-xr-x 1 root root      158360 mar 23  2022 gamemoded
+-rwxr-xr-x 1 root root       14648 mar 27  2022 gamma4scanimage
+-rwxr-xr-x 1 root root       22920 sty 28  2026 gapplication
+-rwxr-xr-x 1 root root      105936 sty 21  2025 gatttool
+-rwxr-xr-x 1 root root      321936 mar 21  2022 gcalccmd
+lrwxrwxrwx 1 root root           6 sie  5  2021 gcc -> gcc-11
+lrwxrwxrwx 1 root root          23 gru 18  2025 gcc-11 -> x86_64-linux-gnu-gcc-11
+lrwxrwxrwx 1 root root          23 gru 19  2025 gcc-12 -> x86_64-linux-gnu-gcc-12
+lrwxrwxrwx 1 root root           9 sie  5  2021 gcc-ar -> gcc-ar-11
+lrwxrwxrwx 1 root root          26 gru 18  2025 gcc-ar-11 -> x86_64-linux-gnu-gcc-ar-11
+lrwxrwxrwx 1 root root          26 gru 19  2025 gcc-ar-12 -> x86_64-linux-gnu-gcc-ar-12
+lrwxrwxrwx 1 root root           9 sie  5  2021 gcc-nm -> gcc-nm-11
+lrwxrwxrwx 1 root root          26 gru 18  2025 gcc-nm-11 -> x86_64-linux-gnu-gcc-nm-11
+lrwxrwxrwx 1 root root          26 gru 19  2025 gcc-nm-12 -> x86_64-linux-gnu-gcc-nm-12
+lrwxrwxrwx 1 root root          13 sie  5  2021 gcc-ranlib -> gcc-ranlib-11
+lrwxrwxrwx 1 root root          30 gru 18  2025 gcc-ranlib-11 -> x86_64-linux-gnu-gcc-ranlib-11
+lrwxrwxrwx 1 root root          30 gru 19  2025 gcc-ranlib-12 -> x86_64-linux-gnu-gcc-ranlib-12
+-rwxr-xr-x 1 root root        3477 cze 13  2024 gcore
+lrwxrwxrwx 1 root root           7 sie  5  2021 gcov -> gcov-11
+lrwxrwxrwx 1 root root          24 gru 18  2025 gcov-11 -> x86_64-linux-gnu-gcov-11
+lrwxrwxrwx 1 root root          24 gru 19  2025 gcov-12 -> x86_64-linux-gnu-gcov-12
+lrwxrwxrwx 1 root root          12 sie  5  2021 gcov-dump -> gcov-dump-11
+lrwxrwxrwx 1 root root          29 gru 18  2025 gcov-dump-11 -> x86_64-linux-gnu-gcov-dump-11
+lrwxrwxrwx 1 root root          29 gru 19  2025 gcov-dump-12 -> x86_64-linux-gnu-gcov-dump-12
+lrwxrwxrwx 1 root root          12 sie  5  2021 gcov-tool -> gcov-tool-11
+lrwxrwxrwx 1 root root          29 gru 18  2025 gcov-tool-11 -> x86_64-linux-gnu-gcov-tool-11
+lrwxrwxrwx 1 root root          29 gru 19  2025 gcov-tool-12 -> x86_64-linux-gnu-gcov-tool-12
+-rwxr-xr-x 1 root root       14712 mar 23  2022 gcr-viewer
+-rwxr-xr-x 1 root root    10280680 cze 13  2024 gdb
+-rwxr-xr-x 1 root root        4627 cze 13  2024 gdb-add-index
+-rwxr-xr-x 1 root root         126 cze 13  2024 gdbtui
+-rwxr-xr-x 1 root root       51592 sty 28  2026 gdbus
+-rwxr-xr-x 1 root root        9228 maj  1  2022 gdialog
+-rwxr-xr-x 1 root root       14672 kwi  2  2026 gdk-pixbuf-csource
+-rwxr-xr-x 1 root root       14656 kwi  2  2026 gdk-pixbuf-pixdata
+-rwxr-xr-x 1 root root       18832 kwi  2  2026 gdk-pixbuf-thumbnailer
+-rwxr-xr-x 1 root root       23328 sty 30  2024 gdmflexiserver
+-rwxr-xr-x 1 root root       18848 sty 30  2024 gdm-screenshot
+-rwxr-xr-x 1 root root       14488 paź 14  2021 geany
+-rwxr-xr-x 1 root root       14640 mar  2  2022 gedit
+-rwxr-xr-x 1 root root       27000 sty 30  2026 gencat
+-rwxr-xr-x 1 root root      661400 mar 24  2022 genisoimage
+lrwxrwxrwx 1 root root           3 paź  8  2024 geqn -> eqn
+lrwxrwxrwx 1 root root          11 paź  8  2024 GET -> lwp-request
+-rwxr-xr-x 1 root root       35112 sty 30  2026 getconf
+-rwxr-xr-x 1 root root        6210 mar 24  2022 geteltorito
+-rwxr-xr-x 1 root root       39576 sty 30  2026 getent
+-rwxr-xr-x 1 root root       31552 sie 29  2021 getfacl
+-rwxr-xr-x 1 root root       14568 gru 16  2022 getkeycodes
+-rwxr-xr-x 1 root root       22912 mar  6  2026 getopt
+-rwxr-xr-x 1 root root       35200 mar 25  2022 gettext
+-rwxr-xr-x 1 root root        5188 mar 25  2022 gettext.sh
+-rwxr-xr-x 1 root root       47504 sty 27  2026 gftodvi
+-rwxr-xr-x 1 root root       27016 sty 27  2026 gftopk
+-rwxr-xr-x 1 root root       27024 sty 27  2026 gftype
+-rwxr-xr-x 1 root root    33564752 mar 23  2022 gh
+lrwxrwxrwx 1 root root           2 wrz 25  2025 ghostscript -> gs
+lrwxrwxrwx 1 root root          12 paź  8  2024 ginstall-info -> install-info
+-rwxr-xr-x 1 root root       92568 sty 28  2026 gio
+lrwxrwxrwx 1 root root          49 sty 28  2026 gio-querymodules -> ../lib/x86_64-linux-gnu/glib-2.0/gio-querymodules
+-rwxr-xr-x 1 root root       18752 mar 20  2023 gipddecode
+-rwxr-xr-x 1 root root     3710360 lut 26  2026 git
+lrwxrwxrwx 1 root root           3 lut 26  2026 git-receive-pack -> git
+-rwxr-xr-x 1 root root      565840 lut 26  2026 git-shell
+lrwxrwxrwx 1 root root           3 lut 26  2026 git-upload-archive -> git
+lrwxrwxrwx 1 root root           3 lut 26  2026 git-upload-pack -> git
+lrwxrwxrwx 1 root root          11 paź  8  2024 gjs -> gjs-console
+-rwxr-xr-x 1 root root       23264 maj 19  2023 gjs-console
+-rwxr-xr-x 1 root root       14648 sty  8  2022 gkbd-keyboard-display
+lrwxrwxrwx 1 root root          53 sty 28  2026 glib-compile-schemas -> ../lib/x86_64-linux-gnu/glib-2.0/glib-compile-schemas
+lrwxrwxrwx 1 root root           4 lut 15  2022 gmake -> make
+-rwxr-xr-x 1 root root      936792 mar 21  2022 gnome-calculator
+-rwxr-xr-x 1 root root      660040 lut 14  2022 gnome-calendar
+lrwxrwxrwx 1 root root          50 paź  8  2024 gnome-characters -> ../share/org.gnome.Characters/org.gnome.Characters
+-rwxr-xr-x 1 root root     4685352 gru 11  2023 gnome-control-center
+-rwxr-xr-x 1 root root       22920 mar 18  2022 gnome-disk-image-mounter
+-rwxr-xr-x 1 root root      744952 mar 18  2022 gnome-disks
+-rwxr-xr-x 1 root root       63952 sie 14  2024 gnome-extensions
+-rwxr-xr-x 1 root root       97128 lut 14  2022 gnome-font-viewer
+lrwxrwxrwx 1 root root           4 kwi 17  2025 gnome-help -> yelp
+lrwxrwxrwx 1 root root          15 paź  8  2024 gnome-keyring -> gnome-keyring-3
+-rwxr-xr-x 1 root root       23080 cze 21  2022 gnome-keyring-3
+-rwxr-xr-x 1 root root     1017128 cze 21  2022 gnome-keyring-daemon
+-rwxr-xr-x 1 root root        1444 gru 28  2022 gnome-language-selector
+-rwxr-xr-x 1 root root      195456 mar 28  2022 gnome-logs
+-rwxr-xr-x 1 root root       67872 mar 23  2022 gnome-power-statistics
+-rwxr-xr-x 1 root root         803 kwi  7  2022 gnome-session
+-rwxr-xr-x 1 root root          54 mar 21  2022 gnome-session-custom-session
+-rwxr-xr-x 1 root root       22848 kwi  7  2022 gnome-session-inhibit
+-rwxr-xr-x 1 root root       67848 kwi  7  2022 gnome-session-properties
+-rwxr-xr-x 1 root root       14960 kwi  7  2022 gnome-session-quit
+-rwxr-xr-x 1 root root       27264 sie 14  2024 gnome-shell
+-rwxr-xr-x 1 root root        1706 sie 14  2024 gnome-shell-extension-tool
+-rwxr-xr-x 1 root root       10609 sie 14  2024 gnome-shell-perf-tool
+-rwxr-xr-x 1 root root      358768 mar 21  2022 gnome-system-monitor
+-rwxr-xr-x 1 root root        3400 mar 28  2022 gnome-terminal
+-rwxr-xr-x 1 root root       77328 mar 28  2022 gnome-terminal.real
+-rwxr-xr-x 1 root root        2718 mar 28  2022 gnome-terminal.wrapper
+lrwxrwxrwx 1 root root          35 paź  8  2024 gnome-text-editor -> /etc/alternatives/gnome-text-editor
+-rwxr-xr-x 1 root root       26936 lut 14  2022 gnome-thumbnail-font
+-rwxr-xr-x 1 root root      416632 mar 24  2022 gnome-todo
+lrwxrwxrwx 1 root root          35 paź  8  2024 gnome-www-browser -> /etc/alternatives/gnome-www-browser
+lrwxrwxrwx 1 root root          21 gru  3  2025 gold -> x86_64-linux-gnu-gold
+-rwsr-xr-x 1 root root       72072 lut  6  2024 gpasswd
+-rwxr-xr-x 1 root root     1050624 sty  5  2026 gpg
+-rwxr-xr-x 1 root root      320472 sty  5  2026 gpg-agent
+-rwxr-xr-x 1 root root      508400 sty  5  2026 gpgcompose
+-rwxr-xr-x 1 root root      129776 sty  5  2026 gpgconf
+-rwxr-xr-x 1 root root       84984 sty  5  2026 gpg-connect-agent
+-rwxr-xr-x 1 root root       35200 sty  5  2026 gpgparsemail
+-rwxr-xr-x 1 root root      428952 sty  5  2026 gpgsm
+-rwxr-xr-x 1 root root       27184 sty  5  2026 gpgsplit
+-rwxr-xr-x 1 root root       64912 sty  5  2026 gpgtar
+-rwxr-xr-x 1 root root      277544 sty  5  2026 gpgv
+-rwxr-xr-x 1 root root      117816 sty  5  2026 gpg-wks-server
+-rwxr-xr-x 1 root root        3516 sty  5  2026 gpg-zip
+lrwxrwxrwx 1 root root           3 paź  8  2024 gpic -> pic
+lrwxrwxrwx 1 root root          22 gru  3  2025 gprof -> x86_64-linux-gnu-gprof
+-rwxr-xr-x 1 root root       80712 paź  7  2024 gpu-manager
+-rwxr-xr-x 1 root root       27016 lip  5  2023 grdctl
+-rwxr-xr-x 1 root root      691040 sty 27  2026 gregorio
+-rwxr-xr-x 1 root root      182728 mar 23  2022 grep
+lrwxrwxrwx 1 root root          10 mar 23  2022 grep-aptavail -> grep-dctrl
+lrwxrwxrwx 1 root root          10 mar 23  2022 grep-available -> grep-dctrl
+-rwxr-xr-x 1 root root       49232 mar 23  2022 grep-dctrl
+lrwxrwxrwx 1 root root          10 mar 23  2022 grep-debtags -> grep-dctrl
+lrwxrwxrwx 1 root root          10 mar 23  2022 grep-status -> grep-dctrl
+-rwxr-xr-x 1 root root       22840 sty 28  2026 gresource
+-rwxr-xr-x 1 root root       96768 mar 23  2022 groff
+-rwxr-xr-x 1 root root        2776 mar 23  2022 grog
+-rwxr-xr-x 1 root root      166456 mar 23  2022 grops
+-rwxr-xr-x 1 root root      121368 mar 23  2022 grotty
+-rwxr-xr-x 1 root root       35336 sty  8  2024 groups
+-rwxr-xr-x 1 root root      386000 gru 18  2022 grub-editenv
+-rwxr-xr-x 1 root root      836048 gru 18  2022 grub-file
+-rwxr-xr-x 1 root root      960432 gru 18  2022 grub-fstest
+-rwxr-xr-x 1 root root      253808 gru 18  2022 grub-glue-efi
+-rwxr-xr-x 1 root root        1681 gru 18  2022 grub-kbdcomp
+-rwxr-xr-x 1 root root      233600 gru 18  2022 grub-menulst2cfg
+-rwxr-xr-x 1 root root      278960 gru 18  2022 grub-mkfont
+-rwxr-xr-x 1 root root      369712 gru 18  2022 grub-mkimage
+-rwxr-xr-x 1 root root      258224 gru 18  2022 grub-mklayout
+-rwxr-xr-x 1 root root      427680 gru 18  2022 grub-mknetdir
+-rwxr-xr-x 1 root root      262352 gru 18  2022 grub-mkpasswd-pbkdf2
+-rwxr-xr-x 1 root root      253520 gru 18  2022 grub-mkrelpath
+-rwxr-xr-x 1 root root     1022432 gru 18  2022 grub-mkrescue
+-rwxr-xr-x 1 root root      505808 gru 18  2022 grub-mkstandalone
+-rwxr-xr-x 1 root root      779104 gru 18  2022 grub-mount
+lrwxrwxrwx 1 root root          34 paź  8  2024 grub-ntldr-img -> ../lib/grub/i386-pc/grub-ntldr-img
+-rwxr-xr-x 1 root root      848720 gru 18  2022 grub-render-label
+-rwxr-xr-x 1 root root      282320 gru 18  2022 grub-script-check
+-rwxr-xr-x 1 root root      800096 gru 18  2022 grub-syslinux2cfg
+-rwxr-xr-x 1 root root       14488 wrz 25  2025 gs
+-rwxr-xr-x 1 root root         350 wrz 25  2025 gsbj
+-rwxr-xr-x 1 root root         352 wrz 25  2025 gsdj
+-rwxr-xr-x 1 root root         352 wrz 25  2025 gsdj500
+-rwxr-xr-x 1 root root       31032 sty 28  2026 gsettings
+-rwxr-xr-x 1 root root       35320 sty 27  2026 gsftopk
+-rwxr-xr-x 1 root root         353 wrz 25  2025 gslj
+-rwxr-xr-x 1 root root         350 wrz 25  2025 gslp
+-rwxr-xr-x 1 root root         277 wrz 25  2025 gsnd
+-rwxr-xr-x 1 root root       22936 mar 27  2026 gst-device-monitor-1.0
+-rwxr-xr-x 1 root root       35144 mar 27  2026 gst-discoverer-1.0
+-rwxr-xr-x 1 root root       63896 gru 17  2024 gst-inspect-1.0
+-rwxr-xr-x 1 root root       39248 gru 17  2024 gst-launch-1.0
+-rwxr-xr-x 1 root root       51608 mar 27  2026 gst-play-1.0
+lrwxrwxrwx 1 root root          41 paź  8  2024 gstreamer-codec-install -> /etc/alternatives/gstreamer-codec-install
+-rwxr-xr-x 1 root root       35208 gru 17  2024 gst-stats-1.0
+-rwxr-xr-x 1 root root       14656 gru 17  2024 gst-tester-1.0
+-rwxr-xr-x 1 root root       18752 gru 17  2024 gst-typefind-1.0
+lrwxrwxrwx 1 root root           3 paź  8  2024 gtbl -> tbl
+-rwxr-xr-x 1 root root       18752 paź 23  2025 gtf
+-rwxr-xr-x 1 root root       55736 maj  7  2024 gtk4-builder-tool
+-rwxr-xr-x 1 root root     8379976 maj  7  2024 gtk4-encode-symbolic-svg
+-rwxr-xr-x 1 root root       18904 maj  7  2024 gtk4-launch
+-rwxr-xr-x 1 root root       14648 maj  7  2024 gtk4-query-settings
+-rwxr-xr-x 1 root root       39656 maj  7  2024 gtk4-update-icon-cache
+-rwxr-xr-x 1 root root       35568 lip 15  2024 gtk-builder-tool
+-rwxr-xr-x 1 root root       18856 lip 15  2024 gtk-encode-symbolic-svg
+-rwxr-xr-x 1 root root       18904 lip 15  2024 gtk-launch
+-rwxr-xr-x 1 root root       14648 lip 15  2024 gtk-query-settings
+-rwxr-xr-x 1 root root       39496 lip 15  2024 gtk-update-icon-cache
+-rwxr-xr-x 1 root root        2346 wrz  5  2022 gunzip
+-rwxr-xr-x 1 root root        6447 wrz  5  2022 gzexe
+-rwxr-xr-x 1 root root       93424 wrz  5  2022 gzip
+-rwxr-xr-x 1 root root       29227 lip 25  2025 h2ph
+-rwxr-xr-x 1 root root       60934 lip 25  2025 h2xs
+-rwxr-xr-x 1 root root       35256 mar  6  2026 hardlink
+-rwxr-xr-x 1 root root       26944 mar 20  2023 hbpldecode
+-rwxr-xr-x 1 root root       57656 sty 21  2025 hciattach
+-rwxr-xr-x 1 root root      167960 sty 21  2025 hciconfig
+-rwxr-xr-x 1 root root      163592 sty 21  2025 hcitool
+lrwxrwxrwx 1 root root           7 mar  6  2026 hd -> hexdump
+-rwxr-xr-x 1 root root       43528 sty  8  2024 head
+lrwxrwxrwx 1 root root          11 paź  8  2024 HEAD -> lwp-request
+-rwxr-xr-x 1 root root        2514 sie 27  2024 helpztags
+-rwxr-xr-x 1 root root       18664 sty 21  2025 hex2hcd
+-rwxr-xr-x 1 root root       51600 mar  6  2026 hexdump
+-rwxr-xr-x 1 root root       18752 mar 20  2023 hipercdecode
+-rwxr-xr-x 1 root root      121672 mar 24  2026 host
+-rwxr-xr-x 1 root root       31240 sty  8  2024 hostid
+-rwxr-xr-x 1 root root       22760 mar 23  2022 hostname
+-rwxr-xr-x 1 root root       31104 mar 13  2026 hostnamectl
+lrwxrwxrwx 1 root root          23 paź  8  2024 hp-align -> ../share/hplip/align.py
+lrwxrwxrwx 1 root root          23 paź  8  2024 hp-check -> ../share/hplip/check.py
+lrwxrwxrwx 1 root root          23 paź  8  2024 hp-clean -> ../share/hplip/clean.py
+lrwxrwxrwx 1 root root          26 paź  8  2024 hp-colorcal -> ../share/hplip/colorcal.py
+lrwxrwxrwx 1 root root          36 paź  8  2024 hp-config_usb_printer -> ../share/hplip/config_usb_printer.py
+lrwxrwxrwx 1 root root          24 paź  8  2024 hp-doctor -> ../share/hplip/doctor.py
+lrwxrwxrwx 1 root root          26 paź  8  2024 hp-firmware -> ../share/hplip/firmware.py
+lrwxrwxrwx 1 root root          22 paź  8  2024 hp-info -> ../share/hplip/info.py
+lrwxrwxrwx 1 root root          24 paź  8  2024 hp-levels -> ../share/hplip/levels.py
+lrwxrwxrwx 1 root root          28 paź  8  2024 hp-logcapture -> ../share/hplip/logcapture.py
+lrwxrwxrwx 1 root root          25 paź  8  2024 hp-makeuri -> ../share/hplip/makeuri.py
+lrwxrwxrwx 1 root root          27 paź  8  2024 hp-pkservice -> ../share/hplip/pkservice.py
+lrwxrwxrwx 1 root root          24 paź  8  2024 hp-plugin -> ../share/hplip/plugin.py
+-rwxr-xr-x 1 root root         719 sty 21  2022 hp-plugin-ubuntu
+lrwxrwxrwx 1 root root          23 paź  8  2024 hp-probe -> ../share/hplip/probe.py
+lrwxrwxrwx 1 root root          23 paź  8  2024 hp-query -> ../share/hplip/query.py
+lrwxrwxrwx 1 root root          22 paź  8  2024 hp-scan -> ../share/hplip/scan.py
+lrwxrwxrwx 1 root root          23 paź  8  2024 hp-setup -> ../share/hplip/setup.py
+lrwxrwxrwx 1 root root          26 paź  8  2024 hp-testpage -> ../share/hplip/testpage.py
+lrwxrwxrwx 1 root root          26 paź  8  2024 hp-timedate -> ../share/hplip/timedate.py
+-rwxr-xr-x 1 root root       10830 gru  8  2023 hwe-support-status
+lrwxrwxrwx 1 root root           7 mar  6  2026 i386 -> setarch
+lrwxrwxrwx 1 root root          34 paź 22  2024 i686-linux-gnu-pkg-config -> /usr/share/pkg-config-crosswrapper
+-rwxr-xr-x 1 root root       39288 kwi 10  2022 ibus
+-rwxr-xr-x 1 root root      199088 kwi 10  2022 ibus-daemon
+-rwxr-xr-x 1 root root        1182 kwi 10  2022 ibus-setup
+-rwxr-xr-x 1 root root        1141 lut  2  2022 ibus-table-createdb
+-rwxr-xr-x 1 root root       43440 mar 25  2022 iceauth
+-rwxr-xr-x 1 root root       51648 mar 25  2022 ico
+-rwxr-xr-x 1 root root       68000 sty 30  2026 iconv
+-rwxr-xr-x 1 root root       39432 sty  8  2024 id
+-rwxr-xr-x 1 root root       27008 sty 12  2022 iecset
+-rwxr-xr-x 1 root root       35360 mar 25  2022 ijs_pxljr
+-rwxr-xr-x 1 root root       11297 sty 17  2022 im-config
+-rwxr-xr-x 1 root root        1798 gru 18  2020 im-launch
+-rwxr-xr-x 1 root root      308984 lut  6  2022 info
+lrwxrwxrwx 1 root root          29 paź  8  2024 infobrowser -> /etc/alternatives/infobrowser
+-rwxr-xr-x 1 root root       63872 maj 16  2023 infocmp
+lrwxrwxrwx 1 root root           3 paź  8  2024 infotocap -> tic
+lrwxrwxrwx 1 root root           2 sty 27  2026 inimf -> mf
+lrwxrwxrwx 1 root root           3 sty 27  2026 initex -> tex
+-rwxr-xr-x 1 root root       34560 mar 24  2022 inputattach
+-rwxr-xr-x 1 root root      145944 sty  8  2024 install
+-rwxr-xr-x 1 root root      105704 lut  6  2022 install-info
+-rwxr-xr-x 1 root root          95 lut 21  2022 install-printerdriver
+-rwxr-xr-x 1 root root        4373 lip 25  2025 instmodsh
+-rwxr-xr-x 1 root root       72000 lut  9  2022 intel-virtual-output
+-rwxr-xr-x 1 root root       18816 mar  6  2026 ionice
+-rwxr-xr-x 1 root root       55744 cze  6  2023 iostat
+-rwxr-xr-x 1 root root      718896 mar 24  2022 ip
+-rwxr-xr-x 1 root root       22984 mar  6  2026 ipcmk
+-rwxr-xr-x 1 root root       18816 mar  6  2026 ipcrm
+-rwxr-xr-x 1 root root       39296 mar  6  2026 ipcs
+-rwxr-xr-x 1 root root       22840 mar 24  2022 ipod-read-sysinfo-extended
+-rwxr-xr-x 1 root root       14648 mar 24  2022 ipod-time-sync
+-rwxr-xr-x 1 root root       43416 gru  3  2025 ippfind
+-rwxr-xr-x 1 root root       96568 gru  3  2025 ipptool
+lrwxrwxrwx 1 root root          28 paź  8  2024 iptables-xml -> ../sbin/xtables-legacy-multi
+-rwxr-xr-x 1 root root       14536 mar 23  2022 ischroot
+-rwxr-xr-x 1 root root       18752 kwi  6  2022 isdv4-serial-debugger
+-rwxr-xr-x 1 root root       18752 kwi  6  2022 isdv4-serial-inputattach
+-rwxr-xr-x 1 root root      187672 mar 24  2022 isodump
+-rwxr-xr-x 1 root root      354840 mar 24  2022 isoinfo
+-rwxr-xr-x 1 root root      191768 mar 24  2022 isovfy
+-rwxr-xr-x 1 root root        7222 gru  2  2021 ispell-wrapper
+lrwxrwxrwx 1 root root          21 sty 18  2025 jar -> /etc/alternatives/jar
+lrwxrwxrwx 1 root root          27 sty 18  2025 jarsigner -> /etc/alternatives/jarsigner
+lrwxrwxrwx 1 root root          22 sty 18  2025 java -> /etc/alternatives/java
+lrwxrwxrwx 1 root root          23 sty 18  2025 javac -> /etc/alternatives/javac
+lrwxrwxrwx 1 root root          25 sty 18  2025 javadoc -> /etc/alternatives/javadoc
+lrwxrwxrwx 1 root root          23 sty 18  2025 javap -> /etc/alternatives/javap
+lrwxrwxrwx 1 root root          22 sty 18  2025 jcmd -> /etc/alternatives/jcmd
+lrwxrwxrwx 1 root root          26 sty 18  2025 jconsole -> /etc/alternatives/jconsole
+lrwxrwxrwx 1 root root          21 sty 18  2025 jdb -> /etc/alternatives/jdb
+lrwxrwxrwx 1 root root          27 sty 18  2025 jdeprscan -> /etc/alternatives/jdeprscan
+lrwxrwxrwx 1 root root          23 sty 18  2025 jdeps -> /etc/alternatives/jdeps
+lrwxrwxrwx 1 root root          23 sty 18  2025 jexec -> /etc/alternatives/jexec
+lrwxrwxrwx 1 root root          21 sty 18  2025 jfr -> /etc/alternatives/jfr
+lrwxrwxrwx 1 root root          23 sty 18  2025 jhsdb -> /etc/alternatives/jhsdb
+lrwxrwxrwx 1 root root          24 sty 18  2025 jimage -> /etc/alternatives/jimage
+lrwxrwxrwx 1 root root          23 sty 18  2025 jinfo -> /etc/alternatives/jinfo
+lrwxrwxrwx 1 root root          23 sty 18  2025 jlink -> /etc/alternatives/jlink
+lrwxrwxrwx 1 root root          22 sty 18  2025 jmap -> /etc/alternatives/jmap
+lrwxrwxrwx 1 root root          22 sty 18  2025 jmod -> /etc/alternatives/jmod
+-rwxr-xr-x 1 root root       47664 sty  8  2024 join
+-rwxr-xr-x 1 root root       35664 mar 23  2022 join-dctrl
+-rwxr-xr-x 1 root root       80272 mar 13  2026 journalctl
+lrwxrwxrwx 1 root root          26 sty 18  2025 jpackage -> /etc/alternatives/jpackage
+-rwxr-xr-x 1 root root       35152 kwi 21  2026 jpgicc
+lrwxrwxrwx 1 root root          21 sty 18  2025 jps -> /etc/alternatives/jps
+lrwxrwxrwx 1 root root          28 sty 18  2025 jrunscript -> /etc/alternatives/jrunscript
+lrwxrwxrwx 1 root root          24 sty 18  2025 jshell -> /etc/alternatives/jshell
+-rwxr-xr-x 1 root root        4992 lip 25  2025 json_pp
+-rwxr-xr-x 1 root root        7013 wrz 12  2025 json_xs
+lrwxrwxrwx 1 root root          24 sty 18  2025 jstack -> /etc/alternatives/jstack
+lrwxrwxrwx 1 root root          23 sty 18  2025 jstat -> /etc/alternatives/jstat
+lrwxrwxrwx 1 root root          24 sty 18  2025 jstatd -> /etc/alternatives/jstatd
+lrwxrwxrwx 1 root root          28 sty 18  2025 jwebserver -> /etc/alternatives/jwebserver
+-rwxr-xr-x 1 root root       18664 gru 16  2022 kbdinfo
+-rwxr-xr-x 1 root root       14872 gru 16  2022 kbd_mode
+-rwxr-xr-x 1 root root       64336 sty  5  2026 kbxutil
+-rwxr-xr-x 1 root root        4902 mar 11  2022 kernel-install
+-rwxr-xr-x 1 root root       14488 mar 24  2022 kerneloops-submit
+-rwxr-xr-x 1 root root         961 sty  2  2022 keyring
+lrwxrwxrwx 1 root root          25 sty 18  2025 keytool -> /etc/alternatives/keytool
+-rwxr-xr-x 1 root root       30952 paź 31  2023 kill
+-rwxr-xr-x 1 root root       32096 mar 24  2022 killall
+-rwxr-xr-x 1 root root      170352 sie 17  2021 kmod
+-rwxr-xr-x 1 root root       18888 lis  5  2021 kmodsign
+-rwxr-xr-x 1 root root       14648 sty 27  2026 kpseaccess
+-rwxr-xr-x 1 root root       14648 sty 27  2026 kpsereadlink
+-rwxr-xr-x 1 root root       14648 sty 27  2026 kpsestat
+-rwxr-xr-x 1 root root       27960 sty 27  2026 kpsewhich
+-rwxr-xr-x 1 root root       14504 sty 21  2025 l2ping
+-rwxr-xr-x 1 root root       35320 sty 21  2025 l2test
+-rwxr-xr-x 1 root root        3820 sie 12  2017 laptop-detect
+-rwxr-xr-x 1 root root       35200 mar  6  2026 last
+lrwxrwxrwx 1 root root           4 mar  6  2026 lastb -> last
+-rwxr-xr-x 1 root root       28288 lut  6  2024 lastlog
+lrwxrwxrwx 1 root root           6 lut  4  2022 latex -> pdftex
+-rwxr-xr-x 1 root root       22848 mar 20  2023 lavadecode
+-rwxr-xr-x 1 root root        7784 cze 16  2020 lcf
+lrwxrwxrwx 1 root root          19 gru  3  2025 ld -> x86_64-linux-gnu-ld
+lrwxrwxrwx 1 root root          23 gru  3  2025 ld.bfd -> x86_64-linux-gnu-ld.bfd
+-rwxr-xr-x 1 root root        5444 sty 30  2026 ldd
+lrwxrwxrwx 1 root root          24 gru  3  2025 ld.gold -> x86_64-linux-gnu-ld.gold
+-rwxr-xr-x 1 root root      199048 kwi 27  2024 less
+-rwxr-xr-x 1 root root       14656 kwi 27  2024 lessecho
+lrwxrwxrwx 1 root root           8 kwi 27  2024 lessfile -> lesspipe
+-rwxr-xr-x 1 root root       24272 kwi 27  2024 lesskey
+-rwxr-xr-x 1 root root        9047 gru 28  2021 lesspipe
+-rwxr-xr-x 1 root root      102144 mar 17  2022 lexgrog
+-rwxr-xr-x 1 root root       15778 lip 25  2025 libnetcfg
+lrwxrwxrwx 1 root root          34 maj  5  2025 libreoffice -> ../lib/libreoffice/program/soffice
+-rwxr-xr-x 1 root root       14760 kwi  1  2022 libwacom-list-devices
+-rwxr-xr-x 1 root root       18904 kwi  1  2022 libwacom-list-local-devices
+-rwxr-xr-x 1 root root        6130 kwi  1  2022 libwacom-show-stylus
+-rwxr-xr-x 1 root root        9109 mar 25  2022 libwacom-update-db
+-rwxr-xr-x 1 root root       31240 sty  8  2024 link
+-rwxr-xr-x 1 root root       27000 kwi 21  2026 linkicc
+lrwxrwxrwx 1 root root           7 mar  6  2026 linux32 -> setarch
+lrwxrwxrwx 1 root root           7 mar  6  2026 linux64 -> setarch
+-rwxr-xr-x 1 root root        1577 lip 11  2021 linux-boot-prober
+-rwxr-xr-x 1 root root        4090 cze 25  2020 linux-check-removal
+-rwxr-xr-x 1 root root        6320 cze 25  2020 linux-update-symlinks
+-rwxr-xr-x 1 root root        2698 maj  3  2021 linux-version
+-rwxr-xr-x 1 root root       15080 mar 25  2022 listres
+-rwxr-xr-x 1 root root       59912 sty  8  2024 ln
+-rwxr-xr-x 1 root root       23200 mar 24  2022 lnstat
+-rwxr-xr-x 1 root root      203528 gru 16  2022 loadkeys
+-rwxr-xr-x 1 root root       31048 gru 16  2022 loadunimap
+-rwxr-xr-x 1 root root          59 maj  5  2025 localc
+-rwxr-xr-x 1 root root       58944 sty 30  2026 locale
+-rwxr-xr-x 1 root root       14488 lut 14  2024 locale-check
+-rwxr-xr-x 1 root root       27000 mar 13  2026 localectl
+-rwxr-xr-x 1 root root      334808 sty 30  2026 localedef
+-rwxr-xr-x 1 root root          59 maj  5  2025 lodraw
+-rwxr-xr-x 1 root root          53 maj  5  2025 loffice
+-rwxr-xr-x 1 root root          64 maj  5  2025 lofromtemplate
+-rwxr-xr-x 1 root root       35808 mar  6  2026 logger
+-rwxr-xr-x 1 root root       52976 lut  6  2024 login
+-rwxr-xr-x 1 root root       59888 mar 13  2026 loginctl
+-rwxr-xr-x 1 root root       31240 sty  8  2024 logname
+-rwxr-xr-x 1 root root          62 maj  5  2025 loimpress
+-rwxr-xr-x 1 root root          59 maj  5  2025 lomath
+-rwxr-xr-x 1 root root       18824 mar  6  2026 look
+-rwxr-xr-x 1 root root          58 maj  5  2025 loweb
+-rwxr-xr-x 1 root root      117736 kwi 17  2026 lowntfs-3g
+-rwxr-xr-x 1 root root          61 maj  5  2025 lowriter
+-rwxr-xr-x 1 root root       26936 gru  3  2025 lp
+-rwxr-xr-x 1 root root       22912 gru  3  2025 lpoptions
+-rwxr-xr-x 1 root root       22912 gru  3  2025 lpq
+-rwxr-xr-x 1 root root       18736 gru  3  2025 lpr
+-rwxr-xr-x 1 root root       14640 gru  3  2025 lprm
+-rwxr-xr-x 1 root root       59544 mar 24  2022 lp_solve
+-rwxr-xr-x 1 root root       39560 gru  3  2025 lpstat
+-rwxr-xr-x 1 root root      138216 sty  8  2024 ls
+-rwxr-xr-x 1 root root       14656 cze  2  2022 lsattr
+-rwxr-xr-x 1 root root      125320 mar  6  2026 lsblk
+-rwxr-xr-x 1 root root        3638 sie 25  2019 lsb_release
+-rwxr-xr-x 1 root root      100736 mar  6  2026 lscpu
+-rwxr-xr-x 1 root root      922824 mar 24  2022 lshw
+-rwxr-xr-x 1 root root         706 lip 25  2023 lsinitramfs
+-rwxr-xr-x 1 root root       51584 mar  6  2026 lsipc
+-rwxr-xr-x 1 root root       31440 mar  6  2026 lslocks
+-rwxr-xr-x 1 root root       51584 mar  6  2026 lslogins
+-rwxr-xr-x 1 root root       35200 mar  6  2026 lsmem
+lrwxrwxrwx 1 root root           4 paź  8  2024 lsmod -> kmod
+-rwxr-xr-x 1 root root       39304 mar  6  2026 lsns
+-rwxr-xr-x 1 root root      167544 mar 24  2022 lsof
+-rwxr-xr-x 1 root root       94288 sie 30  2021 lspci
+-rwxr-xr-x 1 root root        1081 sie 28  2017 lspgpot
+-rwxr-xr-x 1 root root      252432 mar 25  2022 lsusb
+lrwxrwxrwx 1 root root          28 gru 18  2025 lto-dump-11 -> x86_64-linux-gnu-lto-dump-11
+lrwxrwxrwx 1 root root          28 gru 19  2025 lto-dump-12 -> x86_64-linux-gnu-lto-dump-12
+-rwxr-xr-x 1 root root     7008040 sty 27  2026 luahbtex
+-rwxr-xr-x 1 root root     6893416 sty 27  2026 luajithbtex
+-rwxr-xr-x 1 root root     6852456 sty 27  2026 luajittex
+lrwxrwxrwx 1 root root           8 lut  4  2022 lualatex -> luahbtex
+-rwxr-xr-x 1 root root     6967048 sty 27  2026 luatex
+-rwxr-xr-x 1 root root       49600 mar 25  2022 luit
+lrwxrwxrwx 1 root root          53 lut  4  2022 lwarpmk -> ../share/texlive/texmf-dist/scripts/lwarp/lwarpmk.lua
+-rwxr-xr-x 1 root root       10292 sty 28  2022 lwp-download
+-rwxr-xr-x 1 root root        2711 sty 28  2022 lwp-dump
+-rwxr-xr-x 1 root root        2413 sty 28  2022 lwp-mirror
+-rwxr-xr-x 1 root root       16202 sty 28  2022 lwp-request
+lrwxrwxrwx 1 root root          23 paź  8  2024 lzcat -> /etc/alternatives/lzcat
+lrwxrwxrwx 1 root root          23 paź  8  2024 lzcmp -> /etc/alternatives/lzcmp
+lrwxrwxrwx 1 root root          24 paź  8  2024 lzdiff -> /etc/alternatives/lzdiff
+lrwxrwxrwx 1 root root          25 paź  8  2024 lzegrep -> /etc/alternatives/lzegrep
+lrwxrwxrwx 1 root root          25 paź  8  2024 lzfgrep -> /etc/alternatives/lzfgrep
+lrwxrwxrwx 1 root root          24 paź  8  2024 lzgrep -> /etc/alternatives/lzgrep
+lrwxrwxrwx 1 root root          24 paź  8  2024 lzless -> /etc/alternatives/lzless
+lrwxrwxrwx 1 root root          22 paź  8  2024 lzma -> /etc/alternatives/lzma
+-rwxr-xr-x 1 root root       14568 kwi  8  2022 lzmainfo
+lrwxrwxrwx 1 root root          24 paź  8  2024 lzmore -> /etc/alternatives/lzmore
+-rwxr-xr-x 1 root root       29520 mar 24  2022 m2300w
+-rwxr-xr-x 1 root root       14578 mar 24  2022 m2300w-wrapper
+-rwxr-xr-x 1 root root       29520 mar 24  2022 m2400w
+-rwxr-xr-x 1 root root       14656 sty 27  2026 mag
+-rwxr-xr-x 1 root root      255696 lut 15  2022 make
+-rwxr-xr-x 1 root root        4905 lut 15  2022 make-first-existing-target
+-rwxr-xr-x 1 root root       86728 sty 27  2026 makeindex
+-rwxr-xr-x 1 root root       47424 sty 27  2026 makejvf
+-rwxr-xr-x 1 root root         958 wrz 19  2022 mako-render
+-rwxr-xr-x 1 root root      120504 mar 17  2022 man
+-rwxr-xr-x 1 root root      143296 mar 17  2022 mandb
+-rwxr-xr-x 1 root root       31520 mar 17  2022 manpath
+-rwxr-xr-x 1 root root       36536 mar 17  2022 man-recode
+-rwxr-xr-x 1 root root       31048 gru 16  2022 mapscrn
+-rwxr-xr-x 1 root root      158504 sty 23  2022 mawk
+-rwxr-xr-x 1 root root       27080 mar  6  2026 mcookie
+-rwxr-xr-x 1 root root       43432 sty  8  2024 md5sum
+lrwxrwxrwx 1 root root           6 paź  8  2024 md5sum.textutils -> md5sum
+-rwxr-xr-x 1 root root       51608 mar 24  2026 mdig
+-rwxr-xr-x 1 root root        7496 sty 30  2026 memusage
+-rwxr-xr-x 1 root root       22904 sty 30  2026 memusagestat
+-rwxr-xr-x 1 root root      115936 sty 27  2026 mendex
+-rwxr-xr-x 1 root root        5807 wrz 28  2023 mesa-overlay-control.py
+-rwxr-xr-x 1 root root       14720 mar  6  2026 mesg
+-rwxr-xr-x 1 root root      401344 sty 27  2026 mf
+-rwxr-xr-x 1 root root     1435576 sty 27  2026 mflua
+-rwxr-xr-x 1 root root     1435576 sty 27  2026 mfluajit
+lrwxrwxrwx 1 root root           8 sty 27  2026 mfluajit-nowin -> mfluajit
+lrwxrwxrwx 1 root root           5 sty 27  2026 mflua-nowin -> mflua
+-rwxr-xr-x 1 root root      392784 sty 27  2026 mf-nowin
+lrwxrwxrwx 1 root root           5 sty 27  2026 mfplain -> mpost
+-rwxr-xr-x 1 root root       47528 sty 27  2026 mft
+-rwxr-xr-x 1 root root        3060 gru 18  2021 migrate-pubring-from-classic-gpg
+-rwxr-xr-x 1 root root        9564 sty 10  2022 mimeopen
+-rwxr-xr-x 1 root root       13068 sty 10  2022 mimetype
+-rwxr-xr-x 1 root root       28112 mar 24  2022 min12xxw
+-rwxr-xr-x 1 root root       68104 sty  8  2024 mkdir
+-rwxr-xr-x 1 root root       39432 sty  8  2024 mkfifo
+-rwxr-xr-x 1 root root          65 mar 25  2022 mkfontdir
+-rwxr-xr-x 1 root root       43696 mar 25  2022 mkfontscale
+-rwxr-xr-x 1 root root        1055 sty 27  2026 mkindex
+lrwxrwxrwx 1 root root          11 paź  8  2024 mkisofs -> genisoimage
+-rwxr-xr-x 1 root root       16163 gru 16  2022 mk_modmap
+-rwxr-xr-x 1 root root       43528 sty  8  2024 mknod
+-rwxr-xr-x 1 root root         171 sty 27  2026 mkocp
+-rwxr-xr-x 1 root root          85 sty 27  2026 mkofm
+-rwxr-xr-x 1 root root      260792 mar 25  2022 mksquashfs
+-rwxr-xr-x 1 root root       39432 sty  8  2024 mktemp
+lrwxrwxrwx 1 root root           7 lut  4  2022 mktexfmt -> fmtutil
+lrwxrwxrwx 1 root root          52 lut  4  2022 mktexlsr -> ../share/texlive/texmf-dist/scripts/texlive/mktexlsr
+lrwxrwxrwx 1 root root          51 lut  4  2022 mktexmf -> ../share/texlive/texmf-dist/scripts/texlive/mktexmf
+lrwxrwxrwx 1 root root          51 lut  4  2022 mktexpk -> ../share/texlive/texmf-dist/scripts/texlive/mktexpk
+lrwxrwxrwx 1 root root          52 lut  4  2022 mktextfm -> ../share/texlive/texmf-dist/scripts/texlive/mktextfm
+-rwxr-xr-x 1 root root       31016 mar 24  2022 mkzftree
+-rwxr-xr-x 1 root root      280416 gru 20  2023 mmcli
+-rwxr-xr-x 1 root root       60904 sie 24  2023 mokutil
+-rwxr-xr-x 1 root root       18744 mar 18  2022 monitor-sensor
+-rwxr-xr-x 1 root root       43400 mar  6  2026 more
+-rwsr-xr-x 1 root root       47488 mar  6  2026 mount
+-rwxr-xr-x 1 root root       18816 mar  6  2026 mountpoint
+-rwxr-xr-x 1 root root       71912 mar 24  2022 mousetweaks
+-rwxr-xr-x 1 root root      819200 sty 27  2026 mpost
+-rwxr-xr-x 1 root root       51656 cze  6  2023 mpstat
+lrwxrwxrwx 1 root root          59 lut  4  2022 mptopdf -> ../share/texlive/texmf-dist/scripts/context/perl/mptopdf.pl
+-rwxr-xr-x 1 root root       14648 mar 24  2022 mscompress
+-rwxr-xr-x 1 root root       14648 mar 24  2022 msexpand
+-rwxr-xr-x 1 root root       18768 sty 27  2026 msxlint
+lrwxrwxrwx 1 root root          20 paź  8  2024 mt -> /etc/alternatives/mt
+-rwxr-xr-x 1 root root       68336 kwi 28  2024 mt-gnu
+-rwxr-xr-x 1 root root       73984 sty 11  2022 mtr
+-rwxr-xr-x 1 root root        6584 sty 30  2026 mtrace
+-rwxr-xr-x 1 root root       39216 sty 11  2022 mtr-packet
+-rwxr-xr-x 1 root root      137752 sty  8  2024 mv
+-rwxr-xr-x 1 root root       22912 mar  6  2026 namei
+-rwxr-xr-x 1 root root      283160 paź 10  2024 nano
+-rwxr-xr-x 1 root root     1709488 mar 30  2023 nautilus
+-rwxr-xr-x 1 root root       18736 mar 30  2023 nautilus-autorun-software
+-rwxr-xr-x 1 root root       22760 mar 24  2022 nautilus-sendto
+lrwxrwxrwx 1 root root          22 paź  8  2024 nawk -> /etc/alternatives/nawk
+lrwxrwxrwx 1 root root          20 paź  8  2024 nc -> /etc/alternatives/nc
+-rwxr-xr-x 1 root root       39560 lut 23  2022 nc.openbsd
+-rwxr-xr-x 1 root root         913 mar 23  2022 neqn
+lrwxrwxrwx 1 root root          24 paź  8  2024 netcat -> /etc/alternatives/netcat
+-rwxr-xr-x 1 root root      104832 mar 13  2026 networkctl
+-rwxr-xr-x 1 root root       20185 maj  4  2022 networkd-dispatcher
+-rwsr-xr-x 1 root root       40496 lut  6  2024 newgrp
+-rwxr-xr-x 1 root root       35200 mar 25  2022 ngettext
+-rwxr-xr-x 1 root root       35336 sty  8  2024 nice
+lrwxrwxrwx 1 root root           8 paź  8  2024 nisdomainname -> hostname
+-rwxr-xr-x 1 root root      100936 sty  8  2024 nl
+lrwxrwxrwx 1 root root          19 gru  3  2025 nm -> x86_64-linux-gnu-nm
+-rwxr-xr-x 1 root root      274432 mar  7  2022 nm-applet
+-rwxr-xr-x 1 root root      949008 cze  9  2022 nmcli
+-rwxr-xr-x 1 root root      986128 mar  7  2022 nm-connection-editor
+-rwxr-xr-x 1 root root       22912 cze  9  2022 nm-online
+-rwxr-xr-x 1 root root      751976 cze  9  2022 nmtui
+lrwxrwxrwx 1 root root           5 paź  8  2024 nmtui-connect -> nmtui
+lrwxrwxrwx 1 root root           5 paź  8  2024 nmtui-edit -> nmtui
+lrwxrwxrwx 1 root root           5 paź  8  2024 nmtui-hostname -> nmtui
+-rwxr-xr-x 1 root root       35240 sty  8  2024 nohup
+-rwxr-xr-x 1 root root       18672 kwi 27  2022 notify-send
+-rwxr-xr-x 1 root root       35336 sty  8  2024 nproc
+-rwxr-xr-x 1 root root        3293 mar 23  2022 nroff
+-rwxr-xr-x 1 root root       27240 mar  6  2026 nsenter
+-rwxr-xr-x 1 root root      121672 mar 24  2026 nslookup
+-rwxr-xr-x 1 root root       31104 mar 24  2022 nstat
+-rwxr-xr-x 1 root root       76344 mar 24  2026 nsupdate
+-rwxr-xr-x 1 root root      162824 kwi 17  2026 ntfs-3g
+-rwxr-xr-x 1 root root       14720 kwi 17  2026 ntfs-3g.probe
+-rwxr-xr-x 1 root root       27008 kwi 17  2026 ntfscat
+-rwxr-xr-x 1 root root       39304 kwi 17  2026 ntfscluster
+-rwxr-xr-x 1 root root       31104 kwi 17  2026 ntfscmp
+-rwxr-xr-x 1 root root       43400 kwi 17  2026 ntfsdecrypt
+-rwxr-xr-x 1 root root       27016 kwi 17  2026 ntfsfallocate
+-rwxr-xr-x 1 root root       35208 kwi 17  2026 ntfsfix
+-rwxr-xr-x 1 root root       55688 kwi 17  2026 ntfsinfo
+-rwxr-xr-x 1 root root       28112 kwi 17  2026 ntfsls
+-rwxr-xr-x 1 root root       31112 kwi 17  2026 ntfsmove
+-rwxr-xr-x 1 root root      108928 kwi 17  2026 ntfsrecover
+-rwxr-xr-x 1 root root       80752 kwi 17  2026 ntfssecaudit
+-rwxr-xr-x 1 root root       26936 kwi 17  2026 ntfstruncate
+-rwxr-xr-x 1 root root       18736 kwi 17  2026 ntfsusermap
+-rwxr-xr-x 1 root root       43936 kwi 17  2026 ntfswipe
+-rwxr-xr-x 1 root root       55848 sty  8  2024 numfmt
+-rwxr-xr-x 1 root root       40769 gru 30  2024 nvidia-bug-report.sh
+-rwxr-xr-x 1 root root       54088 sty 21  2025 nvidia-cuda-mps-control
+-rwxr-xr-x 1 root root       18656 sty 21  2025 nvidia-cuda-mps-server
+-rwxr-xr-x 1 root root      142064 sty 21  2025 nvidia-debugdump
+-rwxr-xr-x 1 root root         270 paź  7  2024 nvidia-detector
+-rwxr-xr-x 1 root root     5043392 sty 21  2025 nvidia-ngx-updater
+-rwxr-xr-x 1 root root      208336 sty 21  2025 nvidia-persistenced
+-rwxr-xr-x 1 root root      229888 sty 21  2025 nvidia-powerd
+-rwxr-xr-x 1 root root      244080 lut 14  2022 nvidia-settings
+-rwxr-xr-x 1 root root         900 gru 30  2024 nvidia-sleep.sh
+-rwxr-xr-x 1 root root     1068640 sty 21  2025 nvidia-smi
+-rwxr-xr-x 1 root root      207424 sty 21  2025 nvidia-xconfig
+-rwxr-xr-x 1 root root       18768 mar 20  2023 oakdecode
+-rwxr-xr-x 1 root root      104696 sty 21  2025 obexctl
+lrwxrwxrwx 1 root root          24 gru  3  2025 objcopy -> x86_64-linux-gnu-objcopy
+lrwxrwxrwx 1 root root          24 gru  3  2025 objdump -> x86_64-linux-gnu-objdump
+-rwxr-xr-x 1 root root       24224 mar 25  2022 oclock
+-rwxr-xr-x 1 root root       68104 sty  8  2024 od
+-rwxr-xr-x 1 root root       55704 sty 27  2026 odvicopy
+-rwxr-xr-x 1 root root       47536 sty 27  2026 odvitype
+-rwxr-xr-x 1 root root        8792 lip 29  2025 oem-getlogs
+lrwxrwxrwx 1 root root           7 sty 27  2026 ofm2opl -> omfonts
+-rwxr-xr-x 1 root root      110232 sty 27  2026 omfonts
+lrwxrwxrwx 1 root root          17 paź  8  2024 on_ac_power -> /sbin/on_ac_power
+-rwxr-xr-x 1 root root       18808 mar 13  2026 oomctl
+lrwxrwxrwx 1 root root          22 paź  8  2024 open -> /etc/alternatives/open
+-rwxr-xr-x 1 root root     1001272 kwi  7  2026 openssl
+-rwxr-xr-x 1 root root       23128 gru 16  2022 openvt
+lrwxrwxrwx 1 root root           7 sty 27  2026 opl2ofm -> omfonts
+-rwxr-xr-x 1 root root       18752 mar 20  2023 opldecode
+-rwxr-xr-x 1 root root        9272 maj 19  2022 orca
+-rwxr-xr-x 1 root root          70 mar 25  2022 orca-dm-wrapper
+-rwxr-xr-x 1 root root        4551 lip 11  2021 os-prober
+-rwxr-xr-x 1 root root       39312 sty 27  2026 otangle
+-rwxr-xr-x 1 root root       31040 sty 27  2026 otp2ocp
+-rwxr-xr-x 1 root root       14728 sty 27  2026 outocp
+lrwxrwxrwx 1 root root           7 sty 27  2026 ovf2ovp -> omfonts
+lrwxrwxrwx 1 root root           7 sty 27  2026 ovp2ovf -> omfonts
+-rwxr-xr-x 1 root root       31104 mar 24  2022 p11-kit
+-rwxr-xr-x 1 root root       51624 lut 16  2023 pacat
+-rwxr-xr-x 1 root root       18824 lut 16  2023 pacmd
+-rwxr-xr-x 1 root root       96664 lut 16  2023 pactl
+-rwxr-xr-x 1 root root        2233 lut 16  2023 padsp
+lrwxrwxrwx 1 root root          23 paź  8  2024 pager -> /etc/alternatives/pager
+-rwxr-xr-x 1 root root        2093 lut 21  2022 pa-info
+lrwxrwxrwx 1 root root           5 paź  8  2024 pamon -> pacat
+-rwxr-xr-x 1 root root       14488 mar 24  2022 paperconf
+lrwxrwxrwx 1 root root           5 paź  8  2024 paplay -> pacat
+lrwxrwxrwx 1 root root           5 paź  8  2024 parec -> pacat
+lrwxrwxrwx 1 root root           5 paź  8  2024 parecord -> pacat
+-rwxr-xr-x 1 root root       59784 mar  6  2026 partx
+-rwsr-xr-x 1 root root       59976 lut  6  2024 passwd
+-rwxr-xr-x 1 root root       35240 sty  8  2024 paste
+lrwxrwxrwx 1 root root          28 paź  8  2024 pasteurize -> /etc/alternatives/pasteurize
+-rwxr-xr-x 1 root root       22928 lut 16  2023 pasuspender
+-rwxr-xr-x 1 root root      190992 mar 24  2022 patch
+-rwxr-xr-x 1 root root       35200 sty 27  2026 patgen
+-rwxr-xr-x 1 root root       35336 sty  8  2024 pathchk
+-rwxr-xr-x 1 root root       14648 lut 16  2023 pax11publish
+-rwxr-xr-x 1 root root      113040 sty 27  2026 pbibtex
+lrwxrwxrwx 1 root root           7 sie  8  2024 pdb3 -> pdb3.10
+lrwxrwxrwx 1 root root          24 mar  3  2026 pdb3.10 -> ../lib/python3.10/pdb.py
+-rwxr-xr-x 1 root root         698 wrz 25  2025 pdf2dsc
+-rwxr-xr-x 1 root root         909 wrz 25  2025 pdf2ps
+lrwxrwxrwx 1 root root          58 lut  4  2022 pdfatfi -> ../share/texlive/texmf-dist/scripts/attachfile2/pdfatfi.pl
+-rwxr-xr-x 1 root root       18824 lis  3  2025 pdfattach
+-rwxr-xr-x 1 root root       14648 sty 27  2026 pdfclose
+-rwxr-xr-x 1 root root       23032 lis  3  2025 pdfdetach
+lrwxrwxrwx 1 root root           6 sty 27  2026 pdfetex -> pdftex
+-rwxr-xr-x 1 root root       23064 lis  3  2025 pdffonts
+-rwxr-xr-x 1 root root       39448 lis  3  2025 pdfimages
+-rwxr-xr-x 1 root root       59928 lis  3  2025 pdfinfo
+lrwxrwxrwx 1 root root           6 lut  4  2022 pdflatex -> pdftex
+-rwxr-xr-x 1 root root       27016 sty 27  2026 pdfopen
+-rwxr-xr-x 1 root root       22920 lis  3  2025 pdfseparate
+-rwxr-xr-x 1 root root       35608 lis  3  2025 pdfsig
+-rwxr-xr-x 1 root root     1802504 sty 27  2026 pdftex
+-rwxr-xr-x 1 root root      137712 lis  3  2025 pdftocairo
+-rwxr-xr-x 1 root root      108968 lis  3  2025 pdftohtml
+-rwxr-xr-x 1 root root       35240 lis  3  2025 pdftoppm
+-rwxr-xr-x 1 root root       35360 lis  3  2025 pdftops
+-rwxr-xr-x 1 root root      829320 sty 27  2026 pdftosrc
+-rwxr-xr-x 1 root root       43544 lis  3  2025 pdftotext
+-rwxr-xr-x 1 root root       31112 lis  3  2025 pdfunite
+lrwxrwxrwx 1 root root           6 sty 27  2026 pdvitomp -> pmpost
+-rwxr-xr-x 1 root root       59832 sty 27  2026 pdvitype
+-rwxr-xr-x 1 root root       14640 mar 24  2022 peekfd
+-rwxr-xr-x 1 root root        1622 mar 11  2026 perf
+-rwxr-xr-x 2 root root     3806200 lip 25  2025 perl
+-rwxr-xr-x 2 root root     3806200 lip 25  2025 perl5.34.0
+-rwxr-xr-x 1 root root       14648 lip 25  2025 perl5.34-x86_64-linux-gnu
+-rwxr-xr-x 2 root root       45183 lip 25  2025 perlbug
+-rwxr-xr-x 1 root root         125 sie 25  2021 perldoc
+-rwxr-xr-x 1 root root       57920 lut  6  2022 perli11ndoc
+-rwxr-xr-x 1 root root       10867 lip 25  2025 perlivp
+-rwxr-xr-x 2 root root       45183 lip 25  2025 perlthanks
+-rwxr-xr-x 1 root root         498 wrz 25  2025 pf2afm
+-rwxr-xr-x 1 root root       14648 sty 27  2026 pfb2pfa
+-rwxr-xr-x 1 root root         516 wrz 25  2025 pfbtopfa
+lrwxrwxrwx 1 root root          37 lut 10  2022 pg_archivecleanup -> ../share/postgresql-common/pg_wrapper
+-rwxr-xr-x 1 root root       17431 lis  9  2021 pg_backupcluster
+lrwxrwxrwx 1 root root          37 lut 10  2022 pg_basebackup -> ../share/postgresql-common/pg_wrapper
+lrwxrwxrwx 1 root root          37 lut 10  2022 pgbench -> ../share/postgresql-common/pg_wrapper
+-rwxr-xr-x 1 root root       15065 sty  3  2022 pg_buildext
+-rwxr-xr-x 1 root root        1229 lut 21  2021 pg_config
+-rwxr-xr-x 1 root root        6262 lut 21  2021 pg_conftool
+-rwxr-xr-x 1 root root       35356 paź 15  2021 pg_createcluster
+-rwxr-xr-x 1 root root       23306 wrz 25  2021 pg_ctlcluster
+-rwxr-xr-x 1 root root        8338 wrz 25  2021 pg_dropcluster
+lrwxrwxrwx 1 root root          37 lut 10  2022 pg_dump -> ../share/postgresql-common/pg_wrapper
+lrwxrwxrwx 1 root root          37 lut 10  2022 pg_dumpall -> ../share/postgresql-common/pg_wrapper
+lrwxrwxrwx 1 root root          37 lut 10  2022 pg_isready -> ../share/postgresql-common/pg_wrapper
+-rwxr-xr-x 1 root root        5334 lut 21  2021 pg_lsclusters
+lrwxrwxrwx 1 root root          37 lut 10  2022 pg_receivewal -> ../share/postgresql-common/pg_wrapper
+lrwxrwxrwx 1 root root          37 lut 10  2022 pg_receivexlog -> ../share/postgresql-common/pg_wrapper
+lrwxrwxrwx 1 root root          37 lut 10  2022 pg_recvlogical -> ../share/postgresql-common/pg_wrapper
+-rwxr-xr-x 1 root root        5918 wrz 25  2021 pg_renamecluster
+-rwxr-xr-x 1 root root       30968 paź 31  2023 pgrep
+lrwxrwxrwx 1 root root          37 lut 10  2022 pg_restore -> ../share/postgresql-common/pg_wrapper
+-rwxr-xr-x 1 root root       13778 sty 10  2022 pg_restorecluster
+-rwxr-xr-x 1 root root       34381 wrz 25  2021 pg_upgradecluster
+-rwxr-xr-x 1 root root        9263 wrz 25  2021 pg_virtualenv
+-rwxr-xr-x 1 root root      204840 mar 23  2022 pic
+lrwxrwxrwx 1 root root          22 paź  8  2024 pico -> /etc/alternatives/pico
+-rwxr-xr-x 1 root root        8360 lip 25  2025 piconv
+lrwxrwxrwx 1 root root          14 paź  8  2024 pidof -> /sbin/killall5
+-rwxr-xr-x 1 root root       51656 cze  6  2023 pidstat
+-rwxr-xr-x 1 root root       30968 paź 31  2023 pidwait
+lrwxrwxrwx 1 root root          26 paź  8  2024 pinentry -> /etc/alternatives/pinentry
+-rwxr-xr-x 1 root root       60056 mar 24  2022 pinentry-curses
+-rwxr-xr-x 1 root root       76448 mar 24  2022 pinentry-gnome3
+lrwxrwxrwx 1 root root          30 paź  8  2024 pinentry-x11 -> /etc/alternatives/pinentry-x11
+-rwxr-xr-x 1 root root       76680 lip 24  2025 ping
+lrwxrwxrwx 1 root root           4 lip 24  2025 ping4 -> ping
+lrwxrwxrwx 1 root root           4 lip 24  2025 ping6 -> ping
+-rwxr-xr-x 1 root root       35240 sty  8  2024 pinky
+-rwxr-xr-x 1 root root         221 wrz 22  2025 pip
+-rwxr-xr-x 1 root root         221 wrz 22  2025 pip3
+-rwxr-xr-x 1 root root         221 wrz 22  2025 pip3.10
+-rwxr-xr-x 1 root root       14720 lis  9  2022 pipewire
+-rwxr-xr-x 1 root root      408320 mar  5  2022 pipewire-media-session
+-rwxr-xr-x 1 root root       18744 sty 27  2026 pk2bm
+-rwxr-xr-x 1 root root       18736 kwi 10  2026 pkaction
+-rwxr-xr-x 1 root root       22832 kwi 10  2026 pkcheck
+-rwxr-xr-x 1 root root       59704 kwi 20  2026 pkcon
+-rwsr-xr-x 1 root root       30872 kwi 10  2026 pkexec
+-rwxr-xr-x 2 root root       51488 mar 24  2022 pkg-config
+lrwxrwxrwx 1 root root           5 paź  8  2024 pkill -> pgrep
+-rwxr-xr-x 1 root root       22840 kwi 20  2026 pkmon
+-rwxr-xr-x 1 root root       22920 sty 27  2026 pktogf
+-rwxr-xr-x 1 root root       18736 kwi 10  2026 pkttyagent
+-rwxr-xr-x 1 root root       18816 sty 27  2026 pktype
+-rwxr-xr-x 1 root root        4536 lip 25  2025 pl2pm
+-rwxr-xr-x 1 root root       22904 sty 30  2026 pldd
+-rwxr-xr-x 1 root root         146 lut 23  2022 plog
+-rwxr-xr-x 1 root root       47496 sty 27  2026 pltotf
+-rwxr-xr-x 1 root root       47408 mar 18  2022 plymouth
+-rwxr-xr-x 1 root root       35064 paź 31  2023 pmap
+-rwxr-xr-x 1 root root      823336 sty 27  2026 pmpost
+-rwxr-xr-x 1 root root      632864 sty 27  2026 pmxab
+-rwxr-xr-x 1 root root     1645608 mar 24  2022 pnm2ppa
+-rwxr-xr-x 1 root root        4137 lip 25  2025 pod2html
+-rwxr-xr-x 1 root root       15034 lip 25  2025 pod2man
+-rwxr-xr-x 1 root root       10803 lip 25  2025 pod2text
+-rwxr-xr-x 1 root root        4107 lip 25  2025 pod2usage
+-rwxr-xr-x 1 root root        3658 lip 25  2025 podchecker
+-rwxr-xr-x 1 root root        2837 lut 23  2022 poff
+-rwxr-xr-x 1 root root        1362 lut 23  2022 pon
+-rwxr-xr-x 1 root root       14712 sty 27  2026 pooltype
+lrwxrwxrwx 1 root root          11 paź  8  2024 POST -> lwp-request
+-rwxr-xr-x 1 root root        8089 mar  5  2022 powerprofilesctl
+-rwxr-xr-x 1 root root      100840 gru  3  2025 ppdc
+-rwxr-xr-x 1 root root       76264 gru  3  2025 ppdhtml
+-rwxr-xr-x 1 root root       92648 gru  3  2025 ppdi
+-rwxr-xr-x 1 root root       18816 gru  3  2025 ppdmerge
+-rwxr-xr-x 1 root root       80360 gru  3  2025 ppdpo
+-rwxr-xr-x 1 root root         404 wrz 25  2025 pphs
+-rwxr-xr-x 1 root root       63888 sty 27  2026 ppltotf
+-rwxr-xr-x 1 root root       68176 sty  8  2024 pr
+-rwxr-xr-x 1 root root        5656 mar 23  2022 precat
+-rwxr-xr-x 1 root root       55784 mar 23  2022 preconv
+-rwxr-xr-x 1 root root      134792 sty 27  2026 prepmx
+-rwxr-xr-x 1 root root        5656 mar 23  2022 preunzip
+-rwxr-xr-x 1 root root        5656 mar 23  2022 prezip
+-rwxr-xr-x 1 root root       14640 mar 23  2022 prezip-bin
+-rwxr-xr-x 1 root root       15052 paź  8  2021 prime-select
+-rwxr-xr-x 1 root root        1182 lip 23  2019 prime-supported
+lrwxrwxrwx 1 root root          11 paź  8  2024 print -> run-mailcap
+-rwxr-xr-x 1 root root         395 wrz 25  2025 printafm
+-rwxr-xr-x 1 root root       31112 sty  8  2024 printenv
+-rwxr-xr-x 1 root root        5640 mar 20  2023 printer-profile
+-rwxr-xr-x 1 root root       51648 sty  8  2024 printf
+-rwxr-xr-x 1 root root       27536 mar  6  2026 prlimit
+lrwxrwxrwx 1 root root          16 paź  8  2024 pro -> ubuntu-advantage
+-rwxr-xr-x 1 root root       13658 lip 25  2025 prove
+-rwxr-xr-x 1 root root       22912 mar 24  2022 prtstat
+-rwxr-xr-x 1 root root      141776 paź 31  2023 ps
+-rwxr-xr-x 1 root root         631 wrz 25  2025 ps2ascii
+-rwxr-xr-x 1 root root        1264 wrz 25  2025 ps2epsi
+-rwxr-xr-x 1 root root         272 wrz 25  2025 ps2pdf
+-rwxr-xr-x 1 root root         215 wrz 25  2025 ps2pdf12
+-rwxr-xr-x 1 root root         215 wrz 25  2025 ps2pdf13
+-rwxr-xr-x 1 root root         215 wrz 25  2025 ps2pdf14
+-rwxr-xr-x 1 root root        1078 wrz 25  2025 ps2pdfwr
+-rwxr-xr-x 1 root root      132368 sty 27  2026 ps2pk
+-rwxr-xr-x 1 root root         647 wrz 25  2025 ps2ps
+-rwxr-xr-x 1 root root         669 wrz 25  2025 ps2ps2
+lrwxrwxrwx 1 root root           8 wrz 25  2025 ps2txt -> ps2ascii
+lrwxrwxrwx 1 root root           9 paź  8  2024 psfaddtable -> psfxtable
+lrwxrwxrwx 1 root root           9 paź  8  2024 psfgettable -> psfxtable
+lrwxrwxrwx 1 root root           9 paź  8  2024 psfstriptable -> psfxtable
+-rwxr-xr-x 1 root root       26856 gru 16  2022 psfxtable
+-rwxr-xr-x 1 root root       14656 kwi 21  2026 psicc
+-rwxr-xr-x 1 root root       14640 mar 24  2022 pslog
+lrwxrwxrwx 1 root root          37 lut 10  2022 psql -> ../share/postgresql-common/pg_wrapper
+-rwxr-xr-x 1 root root       36168 mar 24  2022 pstree
+lrwxrwxrwx 1 root root           6 paź  8  2024 pstree.x11 -> pstree
+-rwxr-xr-x 1 root root        3566 lip 25  2025 ptar
+-rwxr-xr-x 1 root root        2645 lip 25  2025 ptardiff
+-rwxr-xr-x 1 root root        4395 lip 25  2025 ptargrep
+-rwxr-xr-x 1 root root      467104 sty 27  2026 ptex
+-rwxr-xr-x 1 root root       47528 sty 27  2026 ptftopl
+-rwxr-xr-x 1 root root      129592 sty  8  2024 ptx
+-rwxr-xr-x 1 root root       96704 lut 16  2023 pulseaudio
+-rwxr-xr-x 1 root root      141696 lis  9  2022 pw-cat
+-rwxr-xr-x 1 root root      137600 lis  9  2022 pw-cli
+-rwxr-xr-x 1 root root       35336 sty  8  2024 pwd
+-rwxr-xr-x 1 root root       35200 lis  9  2022 pw-dot
+lrwxrwxrwx 1 root root           6 paź  8  2024 pw-dsdplay -> pw-cat
+-rwxr-xr-x 1 root root       96640 lis  9  2022 pw-dump
+-rwxr-xr-x 1 root root       14568 paź 31  2023 pwdx
+-rwxr-xr-x 1 root root       31104 lis  9  2022 pw-link
+-rwxr-xr-x 1 root root       18816 lis  9  2022 pw-loopback
+-rwxr-xr-x 1 root root       14720 lis  9  2022 pw-metadata
+-rwxr-xr-x 1 root root       35200 lis  9  2022 pw-mididump
+lrwxrwxrwx 1 root root           6 paź  8  2024 pw-midiplay -> pw-cat
+lrwxrwxrwx 1 root root           6 paź  8  2024 pw-midirecord -> pw-cat
+-rwxr-xr-x 1 root root       92592 lis  9  2022 pw-mon
+lrwxrwxrwx 1 root root           6 paź  8  2024 pw-play -> pw-cat
+-rwxr-xr-x 1 root root       27008 lis  9  2022 pw-profiler
+lrwxrwxrwx 1 root root           6 paź  8  2024 pw-record -> pw-cat
+-rwxr-xr-x 1 root root       27008 lis  9  2022 pw-reserve
+-rwxr-xr-x 1 root root       31104 lis  9  2022 pw-top
+-rwxr-xr-x 1 root root        1992 lis  9  2022 pw-v4l2
+-rwxr-xr-x 1 root root        7815 sie  8  2024 py3clean
+-rwxr-xr-x 1 root root       13193 sie  8  2024 py3compile
+lrwxrwxrwx 1 root root          31 sie  8  2024 py3versions -> ../share/python3/py3versions.py
+lrwxrwxrwx 1 root root           9 sie  8  2024 pydoc3 -> pydoc3.10
+-rwxr-xr-x 1 root root          79 mar  3  2026 pydoc3.10
+lrwxrwxrwx 1 root root          13 sie  8  2024 pygettext3 -> pygettext3.10
+-rwxr-xr-x 1 root root       24235 cze  7  2023 pygettext3.10
+lrwxrwxrwx 1 root root          10 sie  8  2024 python3 -> python3.10
+-rwxr-xr-x 1 root root     5937704 mar  3  2026 python3.10
+lrwxrwxrwx 1 root root          34 mar  3  2026 python3.10-config -> x86_64-linux-gnu-python3.10-config
+lrwxrwxrwx 1 root root          17 sie  8  2024 python3-config -> python3.10-config
+-rwxr-xr-x 1 root root         960 sty 25  2023 python3-futurize
+-rwxr-xr-x 1 root root         964 sty 25  2023 python3-pasteurize
+-rwxr-xr-x 1 root root      719328 mar 24  2022 pzstd
+-rwxr-xr-x 1 root root       23144 mar 20  2023 qpdldecode
+-rwxr-xr-x 1 root root        2453 paź  7  2024 quirks-handler
+lrwxrwxrwx 1 root root          23 gru  3  2025 ranlib -> x86_64-linux-gnu-ranlib
+lrwxrwxrwx 1 root root           4 mar 14  2024 rbash -> bash
+lrwxrwxrwx 1 root root          21 paź  8  2024 rcp -> /etc/alternatives/rcp
+-rwxr-xr-x 1 root root       39104 sty 21  2025 rctest
+-rwxr-xr-x 1 root root        9125 mar 17  2022 rdiffdir
+-rwxr-xr-x 1 root root      100880 mar 24  2022 rdma
+lrwxrwxrwx 1 root root          24 gru  3  2025 readelf -> x86_64-linux-gnu-readelf
+-rwxr-xr-x 1 root root       39336 sty  8  2024 readlink
+-rwxr-xr-x 1 root root       39336 sty  8  2024 realpath
+-rwxr-xr-x 1 root root          89 lut 13  2022 red
+lrwxrwxrwx 1 root root          37 lut 10  2022 reindexdb -> ../share/postgresql-common/pg_wrapper
+-rwxr-xr-x 1 root root      896616 lip  6  2023 remmina
+-rwxr-xr-x 1 root root        1321 lip  6  2023 remmina-file-wrapper
+-rwxr-xr-x 1 root root         530 mar 10  2022 remmina-gnome
+-rwxr-xr-x 1 root root       61216 mar 25  2022 rendercheck
+-rwxr-xr-x 1 root root       14720 mar  6  2026 renice
+lrwxrwxrwx 1 root root           4 paź  8  2024 reset -> tset
+-rwxr-xr-x 1 root root       26952 gru 16  2022 resizecons
+-rwxr-xr-x 1 root root       22912 mar  6  2026 resizepart
+-rwxr-xr-x 1 root root      133656 mar 13  2026 resolvectl
+-rwxr-xr-x 1 root root       14720 mar  6  2026 rev
+-rwxr-xr-x 1 root root       31320 sty 21  2025 rfcomm
+-rwxr-xr-x 1 root root          30 sty 29  2020 rgrep
+-rwxr-xr-x 1 root root       14632 lut 17  2022 rhythmbox
+-rwxr-xr-x 1 root root       49080 lut 17  2022 rhythmbox-client
+lrwxrwxrwx 1 root root          24 paź  8  2024 rlogin -> /etc/alternatives/rlogin
+-rwxr-xr-x 1 root root       59912 sty  8  2024 rm
+-rwxr-xr-x 1 root root       43432 sty  8  2024 rmdir
+lrwxrwxrwx 1 root root          29 sty 18  2025 rmiregistry -> /etc/alternatives/rmiregistry
+lrwxrwxrwx 1 root root           5 sty 27  2026 r-mpost -> mpost
+lrwxrwxrwx 1 root root           4 paź 10  2024 rnano -> nano
+-rwxr-xr-x 1 root root         208 mar 24  2022 routef
+-rwxr-xr-x 1 root root        1656 mar 24  2022 routel
+-rwxr-xr-x 1 root root       96864 mar 25  2022 rpcgen
+lrwxrwxrwx 1 root root           6 sty 27  2026 r-pmpost -> pmpost
+-rwxr-xr-x 1 root root       12639 sty 16  2025 rrsync
+lrwxrwxrwx 1 root root          21 paź  8  2024 rsh -> /etc/alternatives/rsh
+-rwxr-xr-x 1 root root        2610 mar 25  2022 rstart
+-rwxr-xr-x 1 root root        1469 mar 25  2022 rstartd
+-rwxr-xr-x 1 root root      518272 sty 16  2025 rsync
+-rwxr-xr-x 1 root root        5136 sty 16  2025 rsync-ssl
+lrwxrwxrwx 1 root root           6 paź  8  2024 rtstat -> lnstat
+-rwxr-xr-x 1 root root       35336 sty  8  2024 runcon
+lrwxrwxrwx 1 root root          53 lut  4  2022 rungs -> ../share/texlive/texmf-dist/scripts/texlive/rungs.tlu
+-rwxr-xr-x 1 root root       18491 gru 11  2021 run-mailcap
+-rwxr-xr-x 1 root root       27176 mar 23  2022 run-parts
+-rwxr-xr-x 1 root root          57 mar 23  2022 run-with-aspell
+lrwxrwxrwx 1 root root           7 sty 27  2026 r-upmpost -> upmpost
+lrwxrwxrwx 1 root root          23 paź  8  2024 rview -> /etc/alternatives/rview
+lrwxrwxrwx 1 root root          22 lis 13  2024 rvim -> /etc/alternatives/rvim
+-rwxr-xr-x 1 root root       51576 lut  1  2022 rygel
+-rwxr-xr-x 1 root root      399608 cze  6  2023 sadf
+-rwxr-xr-x 1 root root       93184 mar 27  2022 sane-find-scanner
+lrwxrwxrwx 1 root root          21 mar  7  2025 sar -> /etc/alternatives/sar
+-rwxr-xr-x 1 root root      136656 cze  6  2023 sar.sysstat
+-rwxr-xr-x 1 root root       10487 mar 23  2022 savelog
+-rwxr-xr-x 1 root root       27176 lis  5  2021 sbattach
+-rwxr-xr-x 1 root root       35576 lis  5  2021 sbkeysync
+-rwxr-xr-x 1 root root       14952 lis  5  2021 sbsiglist
+-rwxr-xr-x 1 root root       35536 lis  5  2021 sbsign
+-rwxr-xr-x 1 root root       23280 lis  5  2021 sbvarsign
+-rwxr-xr-x 1 root root       35440 lis  5  2021 sbverify
+-rwxr-xr-x 1 root root       64624 mar 27  2022 scanimage
+-rwxr-xr-x 1 root root       82504 sty 27  2026 scor2prt
+-rwxr-xr-x 1 root root      133720 mar  4  2026 scp
+-rwxr-xr-x 1 root root          90 lut 21  2022 scp-dbus-service
+-rwxr-xr-x 1 root root       14488 gru 16  2022 screendump
+-rwxr-xr-x 1 root root       51584 mar  6  2026 script
+-rwxr-xr-x 1 root root       43392 mar  6  2026 scriptlive
+-rwxr-xr-x 1 root root       35200 mar  6  2026 scriptreplay
+-rwxr-xr-x 1 root root       47504 mar 23  2022 sdiff
+-rwxr-xr-x 1 root root      132824 sty 21  2025 sdptool
+-rwxr-xr-x 1 root root     1178864 lut 16  2022 seahorse
+-rwxr-xr-x 1 root root      113224 mar 25  2022 sed
+lrwxrwxrwx 1 root root          11 paź  8  2024 see -> run-mailcap
+-rwxr-xr-x 1 root root         474 gru  2  2021 select-default-iwrap
+-rwxr-xr-x 1 root root        2450 sie 29  2021 select-editor
+-rwxr-xr-x 1 root root        1290 sie 29  2021 sensible-browser
+-rwxr-xr-x 1 root root        1269 sie 29  2021 sensible-editor
+-rwxr-xr-x 1 root root         565 sie 29  2021 sensible-pager
+-rwxr-xr-x 1 root root       47624 sty  8  2024 seq
+lrwxrwxrwx 1 root root          27 sty 18  2025 serialver -> /etc/alternatives/serialver
+-rwxr-xr-x 1 root root       22680 mar 17  2022 session-migration
+-rwxr-xr-x 1 root root       14656 mar 25  2022 sessreg
+-rwxr-xr-x 1 root root       27288 mar  6  2026 setarch
+-rwxr-xr-x 1 root root       43936 sie 29  2021 setfacl
+-rwxr-xr-x 1 root root       51528 gru 16  2022 setfont
+-rwxr-xr-x 1 root root       14568 gru 16  2022 setkeycodes
+-rwxr-xr-x 1 root root       18648 gru 16  2022 setleds
+-rwxr-xr-x 1 root root       14568 gru 16  2022 setlogcons
+-rwxr-xr-x 1 root root       14600 gru 16  2022 setmetamode
+-rwxr-xr-x 1 root root       31112 sie 30  2021 setpci
+-rwxr-xr-x 1 root root       39304 mar  6  2026 setpriv
+-rwxr-xr-x 1 root root       14720 mar  6  2026 setsid
+-rwxr-xr-x 1 root root       35200 mar  6  2026 setterm
+-rwxr-xr-x 1 root root       39233 lis 22  2021 setupcon
+-rwxr-xr-x 1 root root       27344 mar 25  2022 setxkbmap
+-rwxr-xr-x 1 root root      146088 mar  4  2026 sftp
+lrwxrwxrwx 1 root root           6 paź  8  2024 sg -> newgrp
+lrwxrwxrwx 1 root root           4 paź  8  2024 sh -> dash
+-rwxr-xr-x 1 root root       43432 sty  8  2024 sha1sum
+-rwxr-xr-x 1 root root       51624 sty  8  2024 sha224sum
+-rwxr-xr-x 1 root root       51624 sty  8  2024 sha256sum
+-rwxr-xr-x 1 root root       59816 sty  8  2024 sha384sum
+-rwxr-xr-x 1 root root       59816 sty  8  2024 sha512sum
+-rwxr-xr-x 1 root root        9979 lip 25  2025 shasum
+-rwxr-xr-x 1 root root     5070240 kwi 20  2022 shotwell
+-rwxr-xr-x 1 root root       18664 gru 16  2022 showconsolefont
+-rwxr-xr-x 1 root root       18664 gru 16  2022 showkey
+-rwxr-xr-x 1 root root       14656 mar 25  2022 showrgb
+-rwxr-xr-x 1 root root       51720 sty  8  2024 shred
+-rwxr-xr-x 1 root root       47624 sty  8  2024 shuf
+lrwxrwxrwx 1 root root          55 lut  4  2022 simpdftex -> ../share/texlive/texmf-dist/scripts/simpdftex/simpdftex
+-rwxr-xr-x 1 root root      399728 mar 19  2022 simple-scan
+lrwxrwxrwx 1 root root          21 gru  3  2025 size -> x86_64-linux-gnu-size
+-rwxr-xr-x 1 root root       30952 paź 31  2023 skill
+-rwxr-xr-x 1 root root       22768 paź 31  2023 slabtop
+-rwxr-xr-x 1 root root       35336 sty  8  2024 sleep
+lrwxrwxrwx 1 root root           3 mar  4  2026 slogin -> ssh
+-rwxr-xr-x 1 root root       18752 mar 20  2023 slxdecode
+-rwxr-xr-x 1 root root       26944 mar 25  2022 smproxy
+-rwxr-xr-x 1 root root    20764408 mar 12  2026 snap
+lrwxrwxrwx 1 root root          20 mar 12  2026 snapctl -> ../lib/snapd/snapctl
+-rwxr-xr-x 1 root root       39144 mar 12  2026 snapfuse
+lrwxrwxrwx 1 root root           5 paź  8  2024 snice -> skill
+-rwxr-xr-x 1 root root       31208 mar 23  2022 soelim
+lrwxrwxrwx 1 root root          34 maj  5  2025 soffice -> ../lib/libreoffice/program/soffice
+-rwxr-xr-x 1 root root        4176 paź 24  2023 software-properties-gtk
+-rwxr-xr-x 1 root root      101176 sty  8  2024 sort
+-rwxr-xr-x 1 root root       35472 mar 23  2022 sort-dctrl
+-rwxr-xr-x 1 root root        4309 sty 30  2026 sotruss
+-rwxr-xr-x 1 root root      274552 lis  9  2022 spa-acp-tool
+-rwxr-xr-x 1 root root       80360 lis  9  2022 spa-inspect
+-rwxr-xr-x 1 root root       14648 lis  9  2022 spa-json-dump
+-rwxr-xr-x 1 root root       14824 lis  9  2022 spa-monitor
+-rwxr-xr-x 1 root root       31336 lis  9  2022 spa-resample
+-rwxr-xr-x 1 root root        1003 maj 23  2023 spd-conf
+-rwxr-xr-x 1 root root       31888 maj 23  2023 spd-say
+-rwxr-xr-x 1 root root       14656 maj 23  2023 spdsend
+-rwxr-xr-x 1 root root       31168 sty 12  2022 speaker-test
+-rwxr-xr-x 1 root root      211360 maj 23  2023 speech-dispatcher
+-rwxr-xr-x 1 root root       88856 lut 24  2022 spice-vdagent
+-rwxr-xr-x 1 root root       19414 lip 25  2025 splain
+-rwxr-xr-x 1 root root       52192 sty  8  2024 split
+-rwxr-xr-x 1 root root       14488 gru 16  2022 splitfont
+-rwxr-xr-x 1 root root       35192 sty 30  2026 sprof
+lrwxrwxrwx 1 root root          10 paź  8  2024 sqfscat -> unsquashfs
+lrwxrwxrwx 1 root root          10 paź  8  2024 sqfstar -> mksquashfs
+-rwxr-xr-x 1 root root      128072 mar 24  2022 ss
+-rwxr-xr-x 1 root root      846888 mar  4  2026 ssh
+-rwxr-xr-x 1 root root      170416 mar  4  2026 ssh-add
+-rwxr-sr-x 1 root _ssh      293304 mar  4  2026 ssh-agent
+-rwxr-xr-x 1 root root        1455 lip 10  2024 ssh-argv0
+-rwxr-xr-x 1 root root       12676 lut 23  2022 ssh-copy-id
+-rwxr-xr-x 1 root root         985 lut 11  2021 ssh-import-id
+-rwxr-xr-x 1 root root         785 gru  7  2020 ssh-import-id-gh
+-rwxr-xr-x 1 root root         785 gru  7  2020 ssh-import-id-lp
+-rwxr-xr-x 1 root root      457152 mar  4  2026 ssh-keygen
+-rwxr-xr-x 1 root root      195008 mar  4  2026 ssh-keyscan
+-rwxr-xr-x 1 root root        2159 lut 16  2023 start-pulseaudio-x11
+-rwxr-xr-x 1 root root        5519 mar 25  2022 startx
+-rwxr-xr-x 1 root root       80400 sty  8  2024 stat
+lrwxrwxrwx 1 root root           7 sie 13  2024 static-sh -> busybox
+-rwxr-xr-x 1 root root       43528 sty  8  2024 stdbuf
+-rwxr-xr-x 1 root root     1972848 lut 16  2022 strace
+-rwxr-xr-x 1 root root        1821 lut 16  2021 strace-log-merge
+-rwxr-xr-x 1 root root        7941 lip 25  2025 streamzip
+lrwxrwxrwx 1 root root          24 gru  3  2025 strings -> x86_64-linux-gnu-strings
+lrwxrwxrwx 1 root root          22 gru  3  2025 strip -> x86_64-linux-gnu-strip
+-rwxr-xr-x 1 root root       76296 sty  8  2024 stty
+-rwsr-xr-x 1 root root       55680 mar  6  2026 su
+-rwsr-xr-x 1 root root      232416 mar  2  2026 sudo
+lrwxrwxrwx 1 root root           4 mar  2  2026 sudoedit -> sudo
+-rwxr-xr-x 1 root root       89744 mar  2  2026 sudoreplay
+-rwxr-xr-x 1 root root       35240 sty  8  2024 sum
+-rwxr-xr-x 1 root root        4649 mar 25  2022 switcherooctl
+-rwxr-xr-x 1 root root       35240 sty  8  2024 sync
+-rwxr-xr-x 1 root root       35128 sty 27  2026 synctex
+-rwxr-xr-x 1 root root          95 lut 21  2022 system-config-printer
+-rwxr-xr-x 1 root root          80 lut 21  2022 system-config-printer-applet
+-rwxr-xr-x 1 root root     1115760 mar 13  2026 systemctl
+lrwxrwxrwx 1 root root          20 mar 13  2026 systemd -> /lib/systemd/systemd
+-rwxr-xr-x 1 root root     1809160 mar 13  2026 systemd-analyze
+-rwxr-xr-x 1 root root       18928 mar 13  2026 systemd-ask-password
+-rwxr-xr-x 1 root root       18816 mar 13  2026 systemd-cat
+-rwxr-xr-x 1 root root       23016 mar 13  2026 systemd-cgls
+-rwxr-xr-x 1 root root       39312 mar 13  2026 systemd-cgtop
+-rwxr-xr-x 1 root root       51744 mar 13  2026 systemd-cryptenroll
+-rwxr-xr-x 1 root root       27000 mar 13  2026 systemd-delta
+-rwxr-xr-x 1 root root       18808 mar 13  2026 systemd-detect-virt
+-rwxr-xr-x 1 root root       22904 mar 13  2026 systemd-escape
+-rwxr-xr-x 1 root root      121504 mar 13  2026 systemd-hwdb
+-rwxr-xr-x 1 root root       27000 mar 13  2026 systemd-id128
+-rwxr-xr-x 1 root root       22928 mar 13  2026 systemd-inhibit
+-rwxr-xr-x 1 root root       18928 mar 13  2026 systemd-machine-id-setup
+-rwxr-xr-x 1 root root       51808 mar 13  2026 systemd-mount
+-rwxr-xr-x 1 root root       22912 mar 13  2026 systemd-notify
+-rwxr-xr-x 1 root root       18808 mar 13  2026 systemd-path
+-rwxr-xr-x 1 root root       64072 mar 13  2026 systemd-run
+-rwxr-xr-x 1 root root       27000 mar 13  2026 systemd-socket-activate
+-rwxr-xr-x 1 root root       22912 mar 13  2026 systemd-stdio-bridge
+-rwxr-xr-x 1 root root       47608 mar 13  2026 systemd-sysext
+-rwxr-xr-x 1 root root       64184 mar 13  2026 systemd-sysusers
+-rwxr-xr-x 1 root root      100936 mar 13  2026 systemd-tmpfiles
+-rwxr-xr-x 1 root root       35192 mar 13  2026 systemd-tty-ask-password-agent
+lrwxrwxrwx 1 root root          13 mar 13  2026 systemd-umount -> systemd-mount
+-rwxr-xr-x 1 root root       39440 mar 25  2022 t1ascii
+-rwxr-xr-x 1 root root       40504 mar 25  2022 t1asm
+-rwxr-xr-x 1 root root       39432 mar 25  2022 t1binary
+-rwxr-xr-x 1 root root       43488 mar 25  2022 t1disasm
+-rwxr-xr-x 1 root root       47720 mar 25  2022 t1mac
+-rwxr-xr-x 1 root root       39600 mar 25  2022 t1unmac
+-rwxr-xr-x 1 root root       35208 sty 27  2026 t4ht
+-rwxr-xr-x 1 root root       18744 maj 16  2023 tabs
+-rwxr-xr-x 1 root root      100776 sty  8  2024 tac
+-rwxr-xr-x 1 root root       68112 sty  8  2024 tail
+-rwxr-xr-x 1 root root       47584 sty 27  2026 tangle
+-rwxr-xr-x 1 root root       27072 cze  6  2023 tapestat
+-rwxr-xr-x 1 root root      517952 gru  5  2023 tar
+-rwxr-xr-x 1 root root       22912 mar  6  2026 taskset
+-rwxr-xr-x 1 root root      129512 mar 23  2022 tbl
+-rwxr-xr-x 1 root root       39664 mar 23  2022 tbl-dctrl
+lrwxrwxrwx 1 root root           8 paź  8  2024 tclsh -> tclsh8.6
+-rwxr-xr-x 1 root root       14488 mar 25  2022 tclsh8.6
+-rwxr-xr-x 1 root root     1331320 lut 10  2023 tcpdump
+-rwxr-xr-x 1 root root       35336 sty  8  2024 tee
+lrwxrwxrwx 1 root root          24 paź  8  2024 telnet -> /etc/alternatives/telnet
+-rwxr-xr-x 1 root root      110144 mar 24  2022 telnet.netkit
+-rwxr-xr-x 1 root root       14360 mar 23  2022 tempfile
+-rwxr-xr-x 1 root root       43456 sty  8  2024 test
+-rwxr-xr-x 1 root root      409568 sty 27  2026 tex
+-rwxr-xr-x 1 root root       18864 sty 27  2026 tex2aspc
+-rwxr-xr-x 1 root root      104896 sty 27  2026 tex4ht
+lrwxrwxrwx 1 root root          53 lut  4  2022 texdoc -> ../share/texlive/texmf-dist/scripts/texdoc/texdoc.tlu
+lrwxrwxrwx 1 root root          56 lut  4  2022 texdoctk -> ../share/texlive/texmf-dist/scripts/texdoctk/texdoctk.pl
+lrwxrwxrwx 1 root root           8 lut  4  2022 texhash -> mktexlsr
+lrwxrwxrwx 1 root root           6 sty 27  2026 texlua -> luatex
+lrwxrwxrwx 1 root root           6 sty 27  2026 texluac -> luatex
+lrwxrwxrwx 1 root root           9 sty 27  2026 texluajit -> luajittex
+lrwxrwxrwx 1 root root           9 sty 27  2026 texluajitc -> luajittex
+-rwxr-xr-x 1 root root       39328 sty 27  2026 tftopl
+lrwxrwxrwx 1 root root          56 lut  4  2022 thumbpdf -> ../share/texlive/texmf-dist/scripts/thumbpdf/thumbpdf.pl
+lrwxrwxrwx 1 root root          33 sty 29  2026 thunderbird -> ../lib/thunderbird/thunderbird.sh
+-rwxr-xr-x 1 root root       88488 maj 16  2023 tic
+-rwxr-xr-x 1 root root       18744 sty 27  2026 tie
+-rwxr-xr-x 1 root root       35208 kwi 21  2026 tificc
+-rwxr-xr-x 1 root root       27160 mar 25  2022 time
+-rwxr-xr-x 1 root root       47480 mar 13  2026 timedatectl
+-rwxr-xr-x 1 root root       39880 sty  8  2024 timeout
+lrwxrwxrwx 1 root root          52 lut  4  2022 tlmgr -> ../share/texlive/texmf-dist/scripts/texlive/tlmgr.pl
+-rwxr-xr-x 1 root root       18680 paź 31  2023 tload
+-rwxr-xr-x 1 root root        4571 gru 22  2021 tl-paper
+-rwxr-xr-x 1 root root      183192 mar 25  2022 tnftp
+-rwxr-xr-x 1 root root       22840 maj 16  2023 toe
+-rwxr-xr-x 1 root root      133184 paź 31  2023 top
+-rwxr-xr-x 1 root root       22912 mar 21  2022 totem
+-rwxr-xr-x 1 root root       39320 mar 21  2022 totem-video-thumbnailer
+-rwxr-xr-x 1 root root       92680 sty  8  2024 touch
+-rwxr-xr-x 1 root root       12581 sty 27  2026 tpic2pdftex
+-rwxr-xr-x 1 root root       26968 maj 16  2023 tput
+-rwxr-xr-x 1 root root       47624 sty  8  2024 tr
+-rwxr-xr-x 1 root root       18584 lip 24  2025 tracepath
+-rwxr-xr-x 1 root root      628464 mar 21  2022 tracker3
+-rwxr-xr-x 1 root root       35144 kwi 21  2026 transicc
+-rwxr-xr-x 1 root root     1005768 paź 24  2023 transmission-gtk
+-rwxr-xr-x 1 root root       23328 mar 25  2022 transset
+-rwxr-xr-x 1 root root      735856 mar 23  2022 troff
+-rwxr-xr-x 1 root root       26936 sty  8  2024 true
+-rwxr-xr-x 1 root root       35336 sty  8  2024 truncate
+-rwxr-xr-x 1 root root      211328 mar 24  2022 trust
+-rwxr-xr-x 1 root root       26944 maj 16  2023 tset
+-rwxr-xr-x 1 root root       47624 sty  8  2024 tsort
+-rwxr-xr-x 1 root root       47512 sty 27  2026 ttf2afm
+-rwxr-xr-x 1 root root       90336 sty 27  2026 ttf2pk
+-rwxr-xr-x 1 root root      141696 sty 27  2026 ttf2tfm
+-rwxr-xr-x 1 root root      105984 sty 27  2026 ttfdump
+-rwxr-xr-x 1 root root       31240 sty  8  2024 tty
+-rwxr-xr-x 1 root root        1622 mar 11  2026 turbostat
+-rwxr-xr-x 1 root root       15379 sty 30  2026 tzselect
+lrwxrwxrwx 1 root root          16 paź  8  2024 ua -> ubuntu-advantage
+-rwxr-xr-x 1 root root        1018 lis  7  2023 ubuntu-advantage
+lrwxrwxrwx 1 root root          10 lip 29  2025 ubuntu-bug -> apport-bug
+-rwxr-xr-x 1 root root       23440 lis 28  2023 ubuntu-distro-info
+-rwxr-xr-x 1 root root       16749 paź  7  2024 ubuntu-drivers
+-rwxr-xr-x 1 root root     6594872 lis 18  2024 ubuntu-report
+-rwxr-xr-x 1 root root       22783 gru  8  2023 ubuntu-security-status
+-rwxr-xr-x 1 root root       41883 cze 16  2020 ucf
+-rwxr-xr-x 1 root root       19367 cze 16  2020 ucfq
+-rwxr-xr-x 1 root root       10719 cze 16  2020 ucfr
+-rwxr-xr-x 1 root root       27008 mar  6  2026 uclampset
+-rwxr-xr-x 1 root root       26776 mar 25  2022 ucs2any
+-rwxr-xr-x 1 root root     1131856 mar 13  2026 udevadm
+-rwxr-xr-x 1 root root       59776 sie 21  2025 udisksctl
+-rwxr-xr-x 1 root root       22920 mar  6  2026 ul
+-rwxr-xr-x 1 root root      183688 mar 27  2022 umax_pp
+-rwsr-xr-x 1 root root       35200 mar  6  2026 umount
+-rwxr-xr-x 1 root root       35336 sty  8  2024 uname
+-rwxr-xr-x 1 root root       99547 sty 14  2022 unattended-upgrade
+lrwxrwxrwx 1 root root          18 paź  8  2024 unattended-upgrades -> unattended-upgrade
+-rwxr-xr-x 1 root root        2346 wrz  5  2022 uncompress
+-rwxr-xr-x 1 root root       35360 sty  8  2024 unexpand
+-rwxr-xr-x 1 root root        2762 gru 16  2022 unicode_start
+-rwxr-xr-x 1 root root         530 gru 16  2022 unicode_stop
+-rwxr-xr-x 1 root root       43528 sty  8  2024 uniq
+-rwxr-xr-x 1 root root       14720 mar 24  2022 unity-scope-loader
+-rwxr-xr-x 1 root root       31240 sty  8  2024 unlink
+lrwxrwxrwx 1 root root          24 paź  8  2024 unlzma -> /etc/alternatives/unlzma
+-rwxr-xr-x 1 root root        3774 lip 25  2023 unmkinitramfs
+-rwxr-xr-x 1 root root          52 maj  5  2025 unopkg
+-rwxr-xr-x 1 root root       31336 mar  6  2026 unshare
+-rwxr-xr-x 1 root root      135064 mar 25  2022 unsquashfs
+lrwxrwxrwx 1 root root           2 paź  8  2024 unxz -> xz
+-rwxr-xr-x 1 root root      174512 lut  1  2024 unzip
+-rwxr-xr-x 1 root root       80304 lut  1  2024 unzipsfx
+lrwxrwxrwx 1 root root           4 paź  8  2024 unzstd -> zstd
+-rwxr-xr-x 1 root root      119864 sty 27  2026 upbibtex
+-rwxr-xr-x 1 root root       59640 wrz  9  2025 update-alternatives
+-rwxr-xr-x 1 root root       22920 mar 23  2022 update-desktop-database
+-rwxr-xr-x 1 root root        4771 gru  8  2023 update-manager
+-rwxr-xr-x 1 root root       59624 sty 14  2022 update-mime-database
+-rwxr-xr-x 1 root root       84968 lut 28  2023 update-notifier
+lrwxrwxrwx 1 root root          53 lut  4  2022 updmap -> ../share/texlive/texmf-dist/scripts/texlive/updmap.pl
+lrwxrwxrwx 1 root root          57 lut  4  2022 updmap-sys -> ../share/texlive/texmf-dist/scripts/texlive/updmap-sys.sh
+lrwxrwxrwx 1 root root          58 lut  4  2022 updmap-user -> ../share/texlive/texmf-dist/scripts/texlive/updmap-user.sh
+lrwxrwxrwx 1 root root           7 sty 27  2026 updvitomp -> upmpost
+-rwxr-xr-x 1 root root       59832 sty 27  2026 updvitype
+-rwxr-xr-x 1 root root      138216 sty 27  2026 upmendex
+-rwxr-xr-x 1 root root      827432 sty 27  2026 upmpost
+-rwxr-xr-x 1 root root       22832 mar  9  2022 upower
+-rwxr-xr-x 1 root root       63888 sty 27  2026 uppltotf
+-rwxr-xr-x 1 root root      478000 sty 27  2026 uptex
+-rwxr-xr-x 1 root root       51624 sty 27  2026 uptftopl
+-rwxr-xr-x 1 root root       14568 paź 31  2023 uptime
+-rwxr-xr-x 1 root root        2936 mar  4  2022 usb-creator-gtk
+-rwxr-xr-x 1 root root        4429 mar 25  2022 usb-devices
+-rwxr-xr-x 1 root root       31112 mar 25  2022 usbhid-dump
+-rwxr-xr-x 1 root root        1622 mar 11  2026 usbip
+-rwxr-xr-x 1 root root        1622 mar 11  2026 usbipd
+-rwxr-xr-x 1 root root       14656 mar 20  2023 usb_printerid
+-rwxr-xr-x 1 root root       14640 mar 25  2022 usbreset
+-rwxr-xr-x 1 root root       35336 sty  8  2024 users
+-rwxr-xr-x 1 root root       22912 mar  6  2026 utmpdump
+-rwxr-xr-x 1 root root       18816 mar  6  2026 uuidgen
+-rwxr-xr-x 1 root root       22912 mar  6  2026 uuidparse
+lrwxrwxrwx 1 root root          37 lut 10  2022 vacuumdb -> ../share/postgresql-common/pg_wrapper
+lrwxrwxrwx 1 root root          37 lut 10  2022 vacuumlo -> ../share/postgresql-common/pg_wrapper
+-rwxr-xr-x 1 root root      138216 sty  8  2024 vdir
+-rwxr-xr-x 1 root root       55720 sty 27  2026 vftovp
+lrwxrwxrwx 1 root root          20 paź  8  2024 vi -> /etc/alternatives/vi
+lrwxrwxrwx 1 root root          22 paź  8  2024 view -> /etc/alternatives/view
+-rwxr-xr-x 1 root root       31976 mar 25  2022 viewres
+lrwxrwxrwx 1 root root          21 lis 13  2024 vim -> /etc/alternatives/vim
+-rwxr-xr-x 1 root root     3787824 kwi  6  2026 vim.basic
+lrwxrwxrwx 1 root root          25 lis 13  2024 vimdiff -> /etc/alternatives/vimdiff
+-rwxr-xr-x 1 root root     1520320 kwi  6  2026 vim.tiny
+-rwxr-xr-x 1 root root        2154 kwi  6  2026 vimtutor
+-rwxr-xr-x 1 root root       18888 sty 27  2026 vlna
+-rwxr-xr-x 1 root root       39160 paź 31  2023 vmstat
+-rwxr-xr-x 1 root root       14600 mar  2  2022 vmwarectrl
+-rwxr-xr-x 1 root root       63888 sty 27  2026 vptovf
+-rwxr-xr-x 1 root root       26792 cze 28  2022 vstp
+-rwxr-xr-x 1 root root       22760 paź 31  2023 w
+-rwxr-xr-x 1 root root       22912 mar  6  2026 wall
+-rwxr-xr-x 1 root root       27240 paź 31  2023 watch
+-rwxr-xr-x 1 root root       18744 sty  5  2026 watchgnupg
+-rwxr-xr-x 1 root root       43440 sty  8  2024 wc
+-rwxr-xr-x 1 root root       31128 mar  6  2026 wdctl
+-rwxr-xr-x 1 root root       63888 sty 27  2026 weave
+-rwxr-xr-x 1 root root      470032 cze 19  2024 wget
+-rwxr-xr-x 1 root root       48416 mar 17  2022 whatis
+-rwxr-xr-x 1 root root       31576 mar  6  2026 whereis
+lrwxrwxrwx 1 root root          23 paź  8  2024 which -> /etc/alternatives/which
+-rwxr-xr-x 1 root root         946 mar 23  2022 which.debianutils
+-rwxr-xr-x 1 root root       30888 mar 17  2022 whiptail
+-rwxr-xr-x 1 root root       51736 sty  8  2024 who
+-rwxr-xr-x 1 root root       31240 sty  8  2024 whoami
+-rwxr-xr-x 1 root root       48024 lut 22  2022 whoopsie
+-rwxr-xr-x 1 root root       22672 lut 22  2022 whoopsie-preferences
+-rwxr-xr-x 1 root root       51616 sty 27  2026 wofm2opl
+-rwxr-xr-x 1 root root      117128 sty 27  2026 wopl2ofm
+-rwxr-xr-x 1 root root       14640 mar 23  2022 word-list-compress
+-rwxr-xr-x 1 root root       68008 sty 27  2026 wovf2ovp
+-rwxr-xr-x 1 root root      133520 sty 27  2026 wovp2ovf
+-rwxr-xr-x 1 root root       14656 lut 24  2025 wpa_passphrase
+lrwxrwxrwx 1 root root          23 paź  8  2024 write -> /etc/alternatives/write
+-rwxr-xr-x 1 root root       22920 mar  6  2026 write.ul
+lrwxrwxrwx 1 root root           4 paź 23  2025 X -> Xorg
+lrwxrwxrwx 1 root root           1 paź  8  2024 X11 -> .
+-rwxr-xr-x 1 root root      202200 mar 25  2022 x11perf
+-rwxr-xr-x 1 root root        2807 mar 25  2022 x11perfcomp
+lrwxrwxrwx 1 root root           7 mar  6  2026 x86_64 -> setarch
+-rwxr-xr-x 1 root root       27344 gru  3  2025 x86_64-linux-gnu-addr2line
+-rwxr-xr-x 1 root root       55792 gru  3  2025 x86_64-linux-gnu-ar
+-rwxr-xr-x 1 root root      467352 gru  3  2025 x86_64-linux-gnu-as
+-rwxr-xr-x 1 root root       22800 gru  3  2025 x86_64-linux-gnu-c++filt
+lrwxrwxrwx 1 root root           6 paź  8  2024 x86_64-linux-gnu-cpp -> cpp-11
+-rwxr-xr-x 1 root root      928584 gru 18  2025 x86_64-linux-gnu-cpp-11
+-rwxr-xr-x 1 root root     1387752 gru 19  2025 x86_64-linux-gnu-cpp-12
+-rwxr-xr-x 1 root root     1904000 gru  3  2025 x86_64-linux-gnu-dwp
+-rwxr-xr-x 1 root root       35552 gru  3  2025 x86_64-linux-gnu-elfedit
+lrwxrwxrwx 1 root root           6 sie  5  2021 x86_64-linux-gnu-g++ -> g++-11
+-rwxr-xr-x 1 root root      932680 gru 18  2025 x86_64-linux-gnu-g++-11
+lrwxrwxrwx 1 root root           6 sie  5  2021 x86_64-linux-gnu-gcc -> gcc-11
+-rwxr-xr-x 1 root root      928584 gru 18  2025 x86_64-linux-gnu-gcc-11
+-rwxr-xr-x 1 root root     1387752 gru 19  2025 x86_64-linux-gnu-gcc-12
+lrwxrwxrwx 1 root root           9 sie  5  2021 x86_64-linux-gnu-gcc-ar -> gcc-ar-11
+-rwxr-xr-x 1 root root       27176 gru 18  2025 x86_64-linux-gnu-gcc-ar-11
+-rwxr-xr-x 1 root root       35464 gru 19  2025 x86_64-linux-gnu-gcc-ar-12
+lrwxrwxrwx 1 root root           9 sie  5  2021 x86_64-linux-gnu-gcc-nm -> gcc-nm-11
+-rwxr-xr-x 1 root root       27176 gru 18  2025 x86_64-linux-gnu-gcc-nm-11
+-rwxr-xr-x 1 root root       35464 gru 19  2025 x86_64-linux-gnu-gcc-nm-12
+lrwxrwxrwx 1 root root          13 sie  5  2021 x86_64-linux-gnu-gcc-ranlib -> gcc-ranlib-11
+-rwxr-xr-x 1 root root       27176 gru 18  2025 x86_64-linux-gnu-gcc-ranlib-11
+-rwxr-xr-x 1 root root       35464 gru 19  2025 x86_64-linux-gnu-gcc-ranlib-12
+lrwxrwxrwx 1 root root           7 sie  5  2021 x86_64-linux-gnu-gcov -> gcov-11
+-rwxr-xr-x 1 root root      409608 gru 18  2025 x86_64-linux-gnu-gcov-11
+-rwxr-xr-x 1 root root      753928 gru 19  2025 x86_64-linux-gnu-gcov-12
+lrwxrwxrwx 1 root root          12 sie  5  2021 x86_64-linux-gnu-gcov-dump -> gcov-dump-11
+-rwxr-xr-x 1 root root      257880 gru 18  2025 x86_64-linux-gnu-gcov-dump-11
+-rwxr-xr-x 1 root root      589952 gru 19  2025 x86_64-linux-gnu-gcov-dump-12
+lrwxrwxrwx 1 root root          12 sie  5  2021 x86_64-linux-gnu-gcov-tool -> gcov-tool-11
+-rwxr-xr-x 1 root root      282552 gru 18  2025 x86_64-linux-gnu-gcov-tool-11
+-rwxr-xr-x 1 root root      614624 gru 19  2025 x86_64-linux-gnu-gcov-tool-12
+lrwxrwxrwx 1 root root          24 gru  3  2025 x86_64-linux-gnu-gold -> x86_64-linux-gnu-ld.gold
+-rwxr-xr-x 1 root root      114472 gru  3  2025 x86_64-linux-gnu-gprof
+lrwxrwxrwx 1 root root          23 gru  3  2025 x86_64-linux-gnu-ld -> x86_64-linux-gnu-ld.bfd
+-rwxr-xr-x 1 root root     1736184 gru  3  2025 x86_64-linux-gnu-ld.bfd
+-rwxr-xr-x 1 root root     3189920 gru  3  2025 x86_64-linux-gnu-ld.gold
+-rwxr-xr-x 1 root root    24887264 gru 18  2025 x86_64-linux-gnu-lto-dump-11
+-rwxr-xr-x 1 root root    32560176 gru 19  2025 x86_64-linux-gnu-lto-dump-12
+-rwxr-xr-x 1 root root       44672 gru  3  2025 x86_64-linux-gnu-nm
+-rwxr-xr-x 1 root root      166440 gru  3  2025 x86_64-linux-gnu-objcopy
+-rwxr-xr-x 1 root root      373888 gru  3  2025 x86_64-linux-gnu-objdump
+lrwxrwxrwx 1 root root          34 paź 22  2024 x86_64-linux-gnu-pkg-config -> /usr/share/pkg-config-crosswrapper
+-rwxr-xr-x 1 root root        3123 mar  3  2026 x86_64-linux-gnu-python3.10-config
+lrwxrwxrwx 1 root root          34 sie  8  2024 x86_64-linux-gnu-python3-config -> x86_64-linux-gnu-python3.10-config
+-rwxr-xr-x 1 root root       55792 gru  3  2025 x86_64-linux-gnu-ranlib
+-rwxr-xr-x 1 root root      776640 gru  3  2025 x86_64-linux-gnu-readelf
+-rwxr-xr-x 1 root root       31184 gru  3  2025 x86_64-linux-gnu-size
+-rwxr-xr-x 1 root root       31344 gru  3  2025 x86_64-linux-gnu-strings
+-rwxr-xr-x 1 root root      166472 gru  3  2025 x86_64-linux-gnu-strip
+-rwxr-xr-x 2 root root       51488 mar 24  2022 x86_64-pc-linux-gnu-pkg-config
+-rwxr-xr-x 1 root root        1622 mar 11  2026 x86_energy_perf_policy
+-rwxr-xr-x 1 root root       63912 mar 23  2022 xargs
+-rwxr-xr-x 1 root root       56280 mar 25  2022 xauth
+-rwxr-xr-x 1 root root       24736 mar 25  2022 xbiff
+-rwxr-xr-x 1 root root      203264 cze 28  2022 xbrlapi
+-rwxr-xr-x 1 root root       48624 mar 25  2022 xcalc
+-rwxr-xr-x 1 root root       23120 mar 25  2022 xclipboard
+-rwxr-xr-x 1 root root       62528 mar 25  2022 xclock
+-rwxr-xr-x 1 root root       35896 mar 25  2022 xcmsdb
+-rwxr-xr-x 1 root root       23760 mar 25  2022 xconsole
+-rwxr-xr-x 1 root root       22832 mar 25  2022 xcursorgen
+-rwxr-xr-x 1 root root       19008 mar 25  2022 xcutsel
+-rwxr-xr-x 1 root root       51352 kwi 10  2026 xdg-dbus-proxy
+-rwxr-xr-x 1 root root       20642 sie 22  2022 xdg-desktop-icon
+-rwxr-xr-x 1 root root       43280 sie 22  2022 xdg-desktop-menu
+-rwxr-xr-x 1 root root       26934 sie 22  2022 xdg-email
+-rwxr-xr-x 1 root root       30032 sie 22  2022 xdg-icon-resource
+-rwxr-xr-x 1 root root       42126 sie 22  2022 xdg-mime
+-rwxr-xr-x 1 root root       26075 sie 22  2022 xdg-open
+-rwxr-xr-x 1 root root       38003 sie 22  2022 xdg-screensaver
+-rwxr-xr-x 1 root root       38417 sie 22  2022 xdg-settings
+-rwxr-xr-x 1 root root         234 mar 25  2022 xdg-user-dir
+-rwxr-xr-x 1 root root       22680 mar 25  2022 xdg-user-dirs-gtk-update
+-rwxr-xr-x 1 root root       26856 mar 25  2022 xdg-user-dirs-update
+-rwxr-xr-x 1 root root      110720 mar 25  2022 xditview
+-rwxr-xr-x 1 root root       39992 mar 25  2022 xdpyinfo
+-rwxr-xr-x 1 root root       14648 mar 25  2022 xdriinfo
+-rwxr-xr-x 1 root root        3031 sty 27  2026 xdvi
+lrwxrwxrwx 1 root root          26 paź 31  2024 xdvi.bin -> /etc/alternatives/xdvi.bin
+-rwxr-xr-x 1 root root      855832 sty 27  2026 xdvipdfmx
+-rwxr-xr-x 1 root root      767464 sty 27  2026 xdvi-xaw
+-rwxr-xr-x 1 root root      726368 mar 25  2022 xedit
+-rwxr-xr-x 1 root root     2463360 paź 23  2025 Xephyr
+-rwxr-xr-x 1 root root      725384 sty 27  2026 xetex
+-rwxr-xr-x 1 root root       35456 mar 25  2022 xev
+-rwxr-xr-x 1 root root       24256 mar 25  2022 xeyes
+-rwxr-xr-x 1 root root       40968 mar 25  2022 xfd
+-rwxr-xr-x 1 root root       44904 mar 25  2022 xfontsel
+-rwxr-xr-x 1 root root       14656 mar 25  2022 xgamma
+-rwxr-xr-x 1 root root       72064 mar 25  2022 xgc
+-rwxr-xr-x 1 root root       18752 mar 25  2022 xhost
+-rwxr-xr-x 1 root root       22840 mar 25  2022 xinit
+-rwxr-xr-x 1 root root       64336 mar 25  2022 xinput
+-rwxr-xr-x 1 root root       14664 mar 25  2022 xkbbell
+-rwxr-xr-x 1 root root      217192 mar 25  2022 xkbcomp
+-rwxr-xr-x 1 root root       43400 mar 25  2022 xkbevd
+-rwxr-xr-x 1 root root       92512 mar 25  2022 xkbprint
+-rwxr-xr-x 1 root root       23656 mar 25  2022 xkbvleds
+-rwxr-xr-x 1 root root       23720 mar 25  2022 xkbwatch
+-rwxr-xr-x 1 root root       16982 mar 25  2022 xkeystone
+-rwxr-xr-x 1 root root       14648 mar 25  2022 xkill
+-rwxr-xr-x 1 root root       23472 mar 25  2022 xload
+-rwxr-xr-x 1 root root       23744 mar 25  2022 xlogo
+-rwxr-xr-x 1 root root       14648 mar 25  2022 xlsatoms
+-rwxr-xr-x 1 root root       18752 mar 25  2022 xlsclients
+-rwxr-xr-x 1 root root       27032 mar 25  2022 xlsfonts
+-rwxr-xr-x 1 root root       49472 mar 25  2022 xmag
+-rwxr-xr-x 1 root root       79056 mar 25  2022 xman
+-rwxr-xr-x 1 root root       23672 mar 25  2022 xmessage
+-rwxr-xr-x 1 root root      129432 sty 27  2026 xml2pmx
+-rwxr-xr-x 1 root root       43704 mar 25  2022 xmodmap
+-rwxr-xr-x 1 root root       14880 mar 25  2022 xmore
+-rwxr-xr-x 1 root root         274 paź 23  2025 Xorg
+-rwxr-xr-x 1 root root       49776 mar 25  2022 xprop
+-rwxr-xr-x 1 root root       18752 mar 20  2023 xqxdecode
+-rwxr-xr-x 1 root root       63904 mar 25  2022 xrandr
+-rwxr-xr-x 1 root root       35224 mar 25  2022 xrdb
+-rwxr-xr-x 1 root root       14728 mar 25  2022 xrefresh
+lrwxrwxrwx 1 root root          35 paź  8  2024 x-session-manager -> /etc/alternatives/x-session-manager
+-rwxr-xr-x 1 root root       35136 mar 25  2022 xset
+-rwxr-xr-x 1 root root       14656 mar 25  2022 xsetmode
+-rwxr-xr-x 1 root root       14656 mar 25  2022 xsetpointer
+-rwxr-xr-x 1 root root       18752 mar 25  2022 xsetroot
+-rwxr-xr-x 1 root root       65376 kwi  6  2022 xsetwacom
+-rwxr-xr-x 1 root root      101080 mar 25  2022 xsm
+-rwxr-xr-x 1 root root       15248 mar 25  2022 xstdcmap
+-rwxr-xr-x 1 root root        5167 lip 25  2025 xsubpp
+lrwxrwxrwx 1 root root          37 paź  8  2024 x-terminal-emulator -> /etc/alternatives/x-terminal-emulator
+-rwxr-xr-x 1 root root       44808 mar 25  2022 xvidtune
+-rwxr-xr-x 1 root root       18744 mar 25  2022 xvinfo
+-rwxr-xr-x 1 root root     2221016 paź 23  2025 Xwayland
+-rwxr-xr-x 1 root root       31040 mar 25  2022 xwd
+-rwxr-xr-x 1 root root       51592 mar 25  2022 xwininfo
+-rwxr-xr-x 1 root root       35120 mar 25  2022 xwud
+lrwxrwxrwx 1 root root          31 paź  8  2024 x-www-browser -> /etc/alternatives/x-www-browser
+-rwxr-xr-x 1 root root       18720 kwi  6  2026 xxd
+-rwxr-xr-x 1 root root       84504 kwi  8  2022 xz
+lrwxrwxrwx 1 root root           2 paź  8  2024 xzcat -> xz
+lrwxrwxrwx 1 root root           6 paź  8  2024 xzcmp -> xzdiff
+-rwxr-xr-x 1 root root        7023 kwi  8  2022 xzdiff
+lrwxrwxrwx 1 root root           6 paź  8  2024 xzegrep -> xzgrep
+lrwxrwxrwx 1 root root           6 paź  8  2024 xzfgrep -> xzgrep
+-rwxr-xr-x 1 root root        6015 kwi  8  2022 xzgrep
+-rwxr-xr-x 1 root root        1799 kwi  8  2022 xzless
+-rwxr-xr-x 1 root root        2162 kwi  8  2022 xzmore
+-rwxr-xr-x 1 root root       67816 kwi 17  2025 yelp
+-rwxr-xr-x 1 root root       31112 sty  8  2024 yes
+lrwxrwxrwx 1 root root           8 paź  8  2024 ypdomainname -> hostname
+-rwxr-xr-x 1 root root        1984 wrz  5  2022 zcat
+-rwxr-xr-x 1 root root        1678 wrz  5  2022 zcmp
+-rwxr-xr-x 1 root root        5898 wrz  5  2022 zdiff
+-rwxr-xr-x 1 root root       26840 sty 30  2026 zdump
+-rwxr-xr-x 1 root root          29 wrz  5  2022 zegrep
+-rwxr-xr-x 1 root root      131840 maj  1  2022 zenity
+-rwxr-xr-x 1 root root          29 wrz  5  2022 zfgrep
+-rwxr-xr-x 1 root root        2081 wrz  5  2022 zforce
+-rwxr-xr-x 1 root root        8103 wrz  5  2022 zgrep
+-rwxr-xr-x 1 root root      203768 mar 25  2022 zip
+-rwxr-xr-x 1 root root       72088 mar 25  2022 zipcloak
+-rwxr-xr-x 1 root root       60065 lip 25  2025 zipdetails
+-rwxr-xr-x 1 root root        2959 lut  1  2024 zipgrep
+-rwxr-xr-x 1 root root      174512 lut  1  2024 zipinfo
+-rwxr-xr-x 1 root root       63896 mar 25  2022 zipnote
+-rwxr-xr-x 1 root root       59800 mar 25  2022 zipsplit
+-rwxr-xr-x 1 root root       26952 mar 20  2023 zjsdecode
+-rwxr-xr-x 1 root root        2206 wrz  5  2022 zless
+-rwxr-xr-x 1 root root        1842 wrz  5  2022 zmore
+-rwxr-xr-x 1 root root        4577 wrz  5  2022 znew
+-rwxr-xr-x 1 root root      875096 mar 24  2022 zstd
+lrwxrwxrwx 1 root root           4 paź  8  2024 zstdcat -> zstd
+-rwxr-xr-x 1 root root        3869 mar 24  2022 zstdgrep
+-rwxr-xr-x 1 root root          30 mar 24  2022 zstdless
+lrwxrwxrwx 1 root root           4 paź  8  2024 zstdmt -> zstd

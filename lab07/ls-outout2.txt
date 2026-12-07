@@ -1,0 +1,4 @@
+total 116
+-rw-rw-r-- 1 student student     56 gru  7 15:39 ls-error.txt
+-rw-rw-r-- 1 student student      0 gru  7 15:39 ls-outout2.txt
+-rw-rw-r-- 1 student student 112786 gru  7 15:39 ls-output.txt
