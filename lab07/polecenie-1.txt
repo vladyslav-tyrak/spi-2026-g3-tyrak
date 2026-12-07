@@ -1,0 +1,18 @@
+  7  45 319 zwierzeta.txt
+7 zwierzeta.txt
+45 zwierzeta.txt
+319 zwierzeta.txt
+cat-help.txt
+litery
+ls-error.txt
+ls-outout2.txt
+ls-output.txt
+ls.txt
+obrazy
+oceny
+polecenie-1.txt
+wplruep.zip
+zwierzeta.txt
+11
+4
+      1       1       2

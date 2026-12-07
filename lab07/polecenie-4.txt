@@ -1,0 +1,13 @@
+krogulec	Raspberry Pi. Receptury	2020	Monk, Simon
+pyton	Pyton. Leksykon kieszonkowy	2014	Lutz, Mark
+sowa	Wyrażenia regularne	2005	Friedl, Jeffrey
+lama	Perl. Wprowadzenie	2006	Schwartz, Randal
+krab	Nauka algorytmów	2022	Heineman, George
+suhak	Wydajność Javy	2020	Oaks, Scott
+dzik	React od podstaw	2021	Porcello, Eve
+polecenie-2.txt:lama	Perl. Wprowadzenie	2006	Schwartz, Randal
+polecenie-3.txt:Perl. Wprowadzenie
+polecenie-3.txt:Perl. Wprowadzenie	2006	Schwartz, Randal
+polecenie-4.txt:lama	Perl. Wprowadzenie	2006	Schwartz, Randal
+zwierzeta.txt:lama	Perl. Wprowadzenie	2006	Schwartz, Randal
+115

@@ -1,0 +1,9 @@
+pyton	Pyton. Leksykon kieszonkowy	2014	Lutz, Mark
+sowa	Wyrażenia regularne	2005	Friedl, Jeffrey
+lama	Perl. Wprowadzenie	2006	Schwartz, Randal
+19
+[
+aa-enabled
+aa-exec
+aa-features-abi
+aconnect
