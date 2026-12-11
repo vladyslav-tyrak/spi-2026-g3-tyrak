@@ -1,0 +1,9 @@
+zipdetails
+zipdetails
+gunzip
+gzip
+streamzip
+gunzip
+gzip
+streamzip
+prokrastynacja
